@@ -1,0 +1,201 @@
+@import 'tailwindcss';
+@import '@fontsource/inter';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-primary: oklch(0.616 0.040 67.8);
+    --font-inter : 'Inter';
+    --color-text: #212121;
+    --animate-jedug: jedug 1.5s ease-in-out infinite alternate;
+    --color-bg : oklch(97.31% 0 0);
+    --animate-fadeIn: fadeIn 0.25s ease-in-out forwards;
+    --animate-show: show 0.25s ease-in-out forwards;
+    --animate-goyang: goyang 1s infinite ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes show {
+    from{
+        opacity: 0;
+    }to{
+        opacity: 1;
+    }
+}
+
+@keyframes goyang {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.clean-popup .leaflet-popup-content-wrapper {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 1.25rem !important;
+}
+
+.clean-popup .leaflet-popup-content {
+  margin: 0 !important;
+  width: auto !important;
+}
+
+.clean-popup .leaflet-popup-tip {
+  background: #ffffff !important;
+}
+
+/* Reset spesifisitas warna link bawaan Leaflet */
+.clean-popup a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.leaflet-popup-close-button {
+    /* Ubah posisi */
+    top: 12px !important;
+    right: 12px !important;
+    
+    /* Ubah ukuran & bentuk */
+    width: 28px !important;
+    height: 28px !important;
+    border-radius: 50% !important;
+    
+    /* Ubah warna dan background */
+    background-color: white !important;
+    color: #64748b !important; /* text-slate-500 */
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05) !important;
+    
+    /* Pusatkan ikon X bawaan */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    
+    /* Transisi halus */
+    transition: all 0.2s ease-in-out !important;
+}
+
+/* Mengubah style teks 'X' bawaannya */
+.leaflet-popup-close-button span {
+    font-size: 16px !important;
+    font-weight: bold !important;
+    line-height: 1 !important;
+}
+
+/* Efek Hover */
+.leaflet-popup-close-button:hover {
+    background-color: white !important;
+    color: #f43f5e !important; /* text-rose-500 */
+    transform: scale(1.05);
+}
+
+/* Hilangkan outline biru saat di-klik */
+.leaflet-popup-close-button:focus {
+    outline: none !important;
+}
+
+.none-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.none-scroll-inText::-webkit-scrollbar {
+    width: 10px !important;
+}
+
+/* .none-scroll-inText::-webkit-scrollbar-track {
+    background: transparent !important;
+} */
+
+.none-scroll-inText::-webkit-scrollbar-thumb {
+    background-color: oklch(0.511 0.096 186.391) !important;
+    border-radius: 20pc;
+}
+
+.none-scroll-inText::-webkit-scrollbar-button {
+    display: none !important;
+}
+
+/* .none-scroll::-webkit-scrollbar {
+    display: none;
+} */
+
+.none-scroll-image::-webkit-scrollbar {
+    @apply h-2
+}
+
+.scroll-pekerjaan::-webkit-scrollbar{
+    @apply w-1.5
+}
+
+.scroll-pekerjaan::-webkit-scrollbar-track{
+    @apply bg-transparent
+}
+
+.scroll-pekerjaan::-webkit-scrollbar-thumb{
+    @apply bg-slate-400 rounded-xl absolute
+}
+.none-scroll-image::-webkit-scrollbar-track {
+    @apply bg-transparent
+}
+
+.none-scroll-image::-webkit-scrollbar-thumb {
+    @apply bg-slate-400 rounded-lg
+}
+
+.none-scroll-image::-webkit-scrollbar-button {
+    display: none !important;
+}
+
+.scroll-berita::-webkit-scrollbar {
+    @apply h-3
+}
+
+.scroll-berita::-webkit-scrollbar-track {
+    @apply rounded-lg bg-slate-300
+}
+
+.scroll-berita::-webkit-scrollbar-thumb {
+    @apply rounded-lg bg-gray-400
+}
+
+.page {
+    /* width: 100%; height: 100%;
+      background: white; border: 1px solid #999;
+      display: flex; justify-content: center; align-items: center;
+      font-size: 24px; font-family: Arial, sans-serif; */
+    @apply w-full h-full shadow-xl flex justify-center items-center text-[24px] font-sans
+}
+@keyframes jedug{
+    0%{
+        transform: scale(0.9);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+#flipbook{
+    @apply w-full h-full
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Firefox */
+.hide-scrollbar {
+    scrollbar-width: none;
+}

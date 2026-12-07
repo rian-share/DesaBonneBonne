@@ -1,0 +1,2762 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1795367309.3558326,
+    "seen": 1795367470.7218113,
+    "ast_hash": "006012ec5a3dce23a1175d927b6408ad",
+    "semantic_hash": "006012ec5a3dce23a1175d927b6408ad"
+  },
+  "app/Http/Controllers/ApbsDesa.php": {
+    "mtime": 1793877179.567742,
+    "seen": 1795367470.7218244,
+    "ast_hash": "7e4c38d49300472099937646de958501",
+    "semantic_hash": "7e4c38d49300472099937646de958501"
+  },
+  "app/Http/Controllers/AuthenticationController.php": {
+    "mtime": 1794413446.5405471,
+    "seen": 1795367470.7218292,
+    "ast_hash": "0336320e2df86215d2e6e09b4644e99d",
+    "semantic_hash": "0336320e2df86215d2e6e09b4644e99d"
+  },
+  "app/Http/Controllers/Controller.php": {
+    "mtime": 1788772350.3207152,
+    "seen": 1795367470.7218323,
+    "ast_hash": "25a307335c0719bc9a91b3f7babd186d",
+    "semantic_hash": "25a307335c0719bc9a91b3f7babd186d"
+  },
+  "app/Http/Controllers/DashboardAdmin.php": {
+    "mtime": 1796206529.1996753,
+    "seen": 1796206649.141696,
+    "ast_hash": "50603fd6deca747fd8ac7790a6ef128a",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Index.php": {
+    "mtime": 1796213384.2851515,
+    "seen": 1796213505.9039245,
+    "ast_hash": "58c6fdc5dedc82b896f8fd50f7e5cdeb",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Infografis.php": {
+    "mtime": 1796238551.870852,
+    "seen": 1796239007.5027738,
+    "ast_hash": "12b3f020b2d499e26321ed94175e1a9a",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/LayananAdmin.php": {
+    "mtime": 1796240752.5225039,
+    "seen": 1796240838.8550763,
+    "ast_hash": "09a3dae573af4a94791b36852bf36fff",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Listings.php": {
+    "mtime": 1793542655.2183254,
+    "seen": 1795367470.721846,
+    "ast_hash": "851e68ec03538c93f3f8c762a5a364ea",
+    "semantic_hash": "851e68ec03538c93f3f8c762a5a364ea"
+  },
+  "app/Http/Controllers/PenyuratanController.php": {
+    "mtime": 1796141745.8316994,
+    "seen": 1796142126.6427522,
+    "ast_hash": "99891b2586c97a6543278ad08d87ede3",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/PpidController.php": {
+    "mtime": 1796209209.5726213,
+    "seen": 1796209218.1836889,
+    "ast_hash": "290ae1843ddfa077deede114f84582a9",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/UserManagementController.php": {
+    "mtime": 1795693191.9963436,
+    "seen": 1795708491.2254481,
+    "ast_hash": "446ee021b8d67def79b7f289f5fd9a9f",
+    "semantic_hash": ""
+  },
+  "app/Http/Middleware/Authenticated.php": {
+    "mtime": 1794480253.1253667,
+    "seen": 1795367470.7218566,
+    "ast_hash": "51bb986e6937adfea345ccc1395a6d32",
+    "semantic_hash": "51bb986e6937adfea345ccc1395a6d32"
+  },
+  "app/Http/Middleware/GuestTicated.php": {
+    "mtime": 1794481075.9233112,
+    "seen": 1795367470.7218585,
+    "ast_hash": "d9a0e7f54fb1cf50dfa99e18ba9f563b",
+    "semantic_hash": "d9a0e7f54fb1cf50dfa99e18ba9f563b"
+  },
+  "app/Http/Middleware/HandleInertiaRequests.php": {
+    "mtime": 1794833408.7684417,
+    "seen": 1795367470.7218611,
+    "ast_hash": "402ab5aad7ab6842900801aa6cfb4eff",
+    "semantic_hash": "402ab5aad7ab6842900801aa6cfb4eff"
+  },
+  "app/Http/Middleware/PendudukBonneBonne.php": {
+    "mtime": 1791369288.305136,
+    "seen": 1795367470.7218635,
+    "ast_hash": "92f271592a8a26f99b107d1c6928d14f",
+    "semantic_hash": "92f271592a8a26f99b107d1c6928d14f"
+  },
+  "app/Http/Middleware/PengajuanSurat.php": {
+    "mtime": 1794505408.8871078,
+    "seen": 1795367470.7218657,
+    "ast_hash": "c5a7b7e000a8d32d3337b5d4aaa55f61",
+    "semantic_hash": "c5a7b7e000a8d32d3337b5d4aaa55f61"
+  },
+  "app/Models/Apbs_Items.php": {
+    "mtime": 1793738823.4392788,
+    "seen": 1795367470.721868,
+    "ast_hash": "7303e7ee0f1fa4c16e08603246119d97",
+    "semantic_hash": "7303e7ee0f1fa4c16e08603246119d97"
+  },
+  "app/Models/Apbs_Kelompok.php": {
+    "mtime": 1796232795.8858106,
+    "seen": 1796232831.0952487,
+    "ast_hash": "8bc80de4755130d8ffcbdda7085c9b02",
+    "semantic_hash": ""
+  },
+  "app/Models/Bansos_Programs.php": {
+    "mtime": 1796241165.0767102,
+    "seen": 1796241198.9401224,
+    "ast_hash": "ee14ec884b3ca53b279b7486188df7d9",
+    "semantic_hash": ""
+  },
+  "app/Models/CategoryListings.php": {
+    "mtime": 1793530960.1183283,
+    "seen": 1795367470.7218747,
+    "ast_hash": "0ec55226f77b2946f713a061301e7323",
+    "semantic_hash": "0ec55226f77b2946f713a061301e7323"
+  },
+  "app/Models/JenisSurat.php": {
+    "mtime": 1794502474.030439,
+    "seen": 1795367470.7218776,
+    "ast_hash": "71ce5a543b1c10187efb73796a8ea0ca",
+    "semantic_hash": "71ce5a543b1c10187efb73796a8ea0ca"
+  },
+  "app/Models/Listing.php": {
+    "mtime": 1793224416.0435371,
+    "seen": 1795367470.721882,
+    "ast_hash": "c7c64d469a4170bce79b1fb0b4401787",
+    "semantic_hash": "c7c64d469a4170bce79b1fb0b4401787"
+  },
+  "app/Models/Penduduk.php": {
+    "mtime": 1796149194.8801885,
+    "seen": 1796168755.96953,
+    "ast_hash": "69277711809b8826e0aaf5466b42b7cf",
+    "semantic_hash": ""
+  },
+  "app/Models/PendudukMutations.php": {
+    "mtime": 1794584730.473711,
+    "seen": 1795367470.7218869,
+    "ast_hash": "aee97413785d82ad73ed9dbbe6bb3636",
+    "semantic_hash": "aee97413785d82ad73ed9dbbe6bb3636"
+  },
+  "app/Models/PenerimaBansos.php": {
+    "mtime": 1792170771.8859632,
+    "seen": 1795367470.7218893,
+    "ast_hash": "1c9dea5027add87af822fc437b24dced",
+    "semantic_hash": "1c9dea5027add87af822fc437b24dced"
+  },
+  "app/Models/PengajuanSurat.php": {
+    "mtime": 1795602521.289456,
+    "seen": 1795602537.421115,
+    "ast_hash": "d18f8d6e0e8efcc2aaa6a706e6f5197b",
+    "semantic_hash": ""
+  },
+  "app/Models/Ppid_documents.php": {
+    "mtime": 1793974848.8073003,
+    "seen": 1795367470.721895,
+    "ast_hash": "2003612f3e737c160807b792c93324ee",
+    "semantic_hash": "2003612f3e737c160807b792c93324ee"
+  },
+  "app/Models/Ppid_subkategori.php": {
+    "mtime": 1793974783.2619581,
+    "seen": 1795367470.7218974,
+    "ast_hash": "2d0c253bcc889adfedf75b138bbb82c2",
+    "semantic_hash": "2d0c253bcc889adfedf75b138bbb82c2"
+  },
+  "app/Models/Profil_Desa.php": {
+    "mtime": 1793100189.8549058,
+    "seen": 1795367470.7219005,
+    "ast_hash": "7e93cc453c898d6828f4e324a0addfe6",
+    "semantic_hash": "7e93cc453c898d6828f4e324a0addfe6"
+  },
+  "app/Models/StuntingGizi.php": {
+    "mtime": 1792604672.4316692,
+    "seen": 1795367470.7219028,
+    "ast_hash": "cd92f32910ec1b932d9f9d2c32a3542c",
+    "semantic_hash": "cd92f32910ec1b932d9f9d2c32a3542c"
+  },
+  "app/Models/User.php": {
+    "mtime": 1796149158.3769188,
+    "seen": 1796168755.9695725,
+    "ast_hash": "bde2d80cb59cc929a5081914f5c2fa20",
+    "semantic_hash": ""
+  },
+  "app/Notifications/notifKasiPelayanan.php": {
+    "mtime": 1795896155.4083135,
+    "seen": 1796085099.5767348,
+    "ast_hash": "d3568aac0aa6885742743b233fdb2031",
+    "semantic_hash": ""
+  },
+  "app/Notifications/sendEmailToMasyarakat.php": {
+    "mtime": 1795103168.7022183,
+    "seen": 1795367470.7219095,
+    "ast_hash": "de0135ef005bd1234332799e97f718e4",
+    "semantic_hash": "de0135ef005bd1234332799e97f718e4"
+  },
+  "app/Policies/penyuratanPolicy.php": {
+    "mtime": 1794846123.4110346,
+    "seen": 1795367470.7219112,
+    "ast_hash": "49b629ea9067edd5bcf08b548be1c8b1",
+    "semantic_hash": "49b629ea9067edd5bcf08b548be1c8b1"
+  },
+  "app/Providers/AppServiceProvider.php": {
+    "mtime": 1794847438.536648,
+    "seen": 1795367470.7219136,
+    "ast_hash": "e267a1011b090832cf1db549c3d22951",
+    "semantic_hash": "e267a1011b090832cf1db549c3d22951"
+  },
+  "app/Services/whoZscors.php": {
+    "mtime": 1792597285.192396,
+    "seen": 1795367470.7219179,
+    "ast_hash": "aa053c33eb2f6541cfdfd588c62f965b",
+    "semantic_hash": "aa053c33eb2f6541cfdfd588c62f965b"
+  },
+  "artisan": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219198,
+    "ast_hash": "e66bb13691f6184c762c196427d8e685",
+    "semantic_hash": "e66bb13691f6184c762c196427d8e685"
+  },
+  "bootstrap/app.php": {
+    "mtime": 1794505835.5570562,
+    "seen": 1795367470.7219214,
+    "ast_hash": "b10d6ebcdfad77d78d3eb22f5a9ded95",
+    "semantic_hash": "b10d6ebcdfad77d78d3eb22f5a9ded95"
+  },
+  "bootstrap/providers.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219236,
+    "ast_hash": "888c810b5a4720916f07aa05dd2c2dd3",
+    "semantic_hash": "888c810b5a4720916f07aa05dd2c2dd3"
+  },
+  "composer.json": {
+    "mtime": 1795033335.272103,
+    "seen": 1795367470.7219253,
+    "ast_hash": "99408358e2bad173e43dd093d1fd0d7e",
+    "semantic_hash": "99408358e2bad173e43dd093d1fd0d7e"
+  },
+  "config/app.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219274,
+    "ast_hash": "8befef279da74e4a8e393cb3d59fd354",
+    "semantic_hash": "8befef279da74e4a8e393cb3d59fd354"
+  },
+  "config/auth.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219307,
+    "ast_hash": "26354511ab860b301f2a3554bc388b91",
+    "semantic_hash": "26354511ab860b301f2a3554bc388b91"
+  },
+  "config/cache.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219326,
+    "ast_hash": "399c7a3b4bca7e3cb9b622828682ab56",
+    "semantic_hash": "399c7a3b4bca7e3cb9b622828682ab56"
+  },
+  "config/database.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219343,
+    "ast_hash": "594a01554ab7583541a8fb05a69f935f",
+    "semantic_hash": "594a01554ab7583541a8fb05a69f935f"
+  },
+  "config/filesystems.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219362,
+    "ast_hash": "bde1aa1027f0448f17348dbd93f3d7ea",
+    "semantic_hash": "bde1aa1027f0448f17348dbd93f3d7ea"
+  },
+  "config/logging.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.721938,
+    "ast_hash": "57cabdaa04bc44810fedbea9ce77b052",
+    "semantic_hash": "57cabdaa04bc44810fedbea9ce77b052"
+  },
+  "config/mail.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219398,
+    "ast_hash": "18601a927b48d38337ba2077426a7d60",
+    "semantic_hash": "18601a927b48d38337ba2077426a7d60"
+  },
+  "config/queue.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219415,
+    "ast_hash": "f98ce92e7bf51db1fabaf8a30e12fc5a",
+    "semantic_hash": "f98ce92e7bf51db1fabaf8a30e12fc5a"
+  },
+  "config/services.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219431,
+    "ast_hash": "918f5aa09663e375f4570301a91548f9",
+    "semantic_hash": "918f5aa09663e375f4570301a91548f9"
+  },
+  "config/session.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219448,
+    "ast_hash": "5ea7169252ec3cc7fad471f5cd0d7678",
+    "semantic_hash": "5ea7169252ec3cc7fad471f5cd0d7678"
+  },
+  "database/factories/UserFactory.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219467,
+    "ast_hash": "1c9f381f9c2bc3027971a3bfdbe99164",
+    "semantic_hash": "1c9f381f9c2bc3027971a3bfdbe99164"
+  },
+  "database/migrations/0001_01_01_000000_create_users_table.php": {
+    "mtime": 1794208631.003498,
+    "seen": 1795367470.7219486,
+    "ast_hash": "e70330d8a3b7cc2523945d39ada7089c",
+    "semantic_hash": "e70330d8a3b7cc2523945d39ada7089c"
+  },
+  "database/migrations/0001_01_01_000001_create_cache_table.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219508,
+    "ast_hash": "6952fb360e8d8b84e6f47573e4459d48",
+    "semantic_hash": "6952fb360e8d8b84e6f47573e4459d48"
+  },
+  "database/migrations/0001_01_01_000002_create_jobs_table.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219536,
+    "ast_hash": "b0603b9fa0a27473971da76bb0c42ee1",
+    "semantic_hash": "b0603b9fa0a27473971da76bb0c42ee1"
+  },
+  "database/migrations/2026_09_30_181711_profil_desa.php": {
+    "mtime": 1790793118.8975663,
+    "seen": 1795367470.7219555,
+    "ast_hash": "aceeb03ff501b0da942c908b045b5986",
+    "semantic_hash": "aceeb03ff501b0da942c908b045b5986"
+  },
+  "database/migrations/2026_10_07_104418_penduduk_bonne_bonne.php": {
+    "mtime": 1791727306.6716492,
+    "seen": 1795367470.7219582,
+    "ast_hash": "836b8bb2a6a585b47f5a01ba99c197f5",
+    "semantic_hash": "836b8bb2a6a585b47f5a01ba99c197f5"
+  },
+  "database/migrations/2026_10_11_142123_bansos.php": {
+    "mtime": 1792341217.3505538,
+    "seen": 1795367470.7219608,
+    "ast_hash": "d96acc085bbd61b5c948b11172fc1ca5",
+    "semantic_hash": "d96acc085bbd61b5c948b11172fc1ca5"
+  },
+  "database/migrations/2026_10_20_194604_gizi_dan_stunting.php": {
+    "mtime": 1792605108.6705954,
+    "seen": 1795367470.7219672,
+    "ast_hash": "15c80c7753ec538e89b92d0486c7f12d",
+    "semantic_hash": "15c80c7753ec538e89b92d0486c7f12d"
+  },
+  "database/migrations/2026_10_27_110038_listings.php": {
+    "mtime": 1793099845.2026675,
+    "seen": 1795367470.72197,
+    "ast_hash": "48f39e148a8dd74c0e21faae7beaa2e5",
+    "semantic_hash": "48f39e148a8dd74c0e21faae7beaa2e5"
+  },
+  "database/migrations/2026_11_01_164937_apbs.php": {
+    "mtime": 1793556003.7621064,
+    "seen": 1795367470.7219725,
+    "ast_hash": "2789c23dcae275987b7e62eb2a180f06",
+    "semantic_hash": "2789c23dcae275987b7e62eb2a180f06"
+  },
+  "database/migrations/2026_11_05_150712_ppid.php": {
+    "mtime": 1793988550.9841466,
+    "seen": 1795367470.721975,
+    "ast_hash": "b0b2a0d7b1e2099e6d76188d2e739ed7",
+    "semantic_hash": "b0b2a0d7b1e2099e6d76188d2e739ed7"
+  },
+  "database/migrations/2026_11_12_133926_penyuraratan.php": {
+    "mtime": 1795428124.0488634,
+    "seen": 1795453736.6123147,
+    "ast_hash": "5d1b613b7b0a75faa4abe4e126287a4b",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_11_19_170019_create_notifications_table.php": {
+    "mtime": 1795107619.229536,
+    "seen": 1795367470.72198,
+    "ast_hash": "fd396841759fbd5474246c762ebef18b",
+    "semantic_hash": "fd396841759fbd5474246c762ebef18b"
+  },
+  "database/seeders/DatabaseSeeder.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219827,
+    "ast_hash": "ab1e985d74209458e33e0f4eb89fb77e",
+    "semantic_hash": "ab1e985d74209458e33e0f4eb89fb77e"
+  },
+  "database/seeders/JenisSuratSeeder.php": {
+    "mtime": 1795531488.2449188,
+    "seen": 1795535698.9229102,
+    "ast_hash": "34e22448ce5355bf945a8d4631f855c3",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1795367985.5030935,
+    "seen": 1795368052.1680534,
+    "ast_hash": "e284929726eec3641f154127920a0484",
+    "semantic_hash": ""
+  },
+  "public/index.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7219906,
+    "ast_hash": "d8eda274115af5fd2aaa8230af329ef7",
+    "semantic_hash": "d8eda274115af5fd2aaa8230af329ef7"
+  },
+  "resources/js/Hooks/predikShare.js": {
+    "mtime": 1792862779.9066095,
+    "seen": 1796201703.3356655,
+    "ast_hash": "4c71e1f9a4d586ed9379cb8066af6b8c",
+    "semantic_hash": "4c71e1f9a4d586ed9379cb8066af6b8c"
+  },
+  "resources/js/Hooks/scrollIndikator.js": {
+    "mtime": 1794480114.994824,
+    "seen": 1796201703.3356686,
+    "ast_hash": "74ca5d9f19ff5ec456415360460b1bdf",
+    "semantic_hash": "74ca5d9f19ff5ec456415360460b1bdf"
+  },
+  "resources/js/Hooks/useMaps.js": {
+    "mtime": 1793219444.3315327,
+    "seen": 1796201703.335672,
+    "ast_hash": "eb2694b6035668fb3db702975cb93c3b",
+    "semantic_hash": "eb2694b6035668fb3db702975cb93c3b"
+  },
+  "resources/js/Layouts/adminLayout.jsx": {
+    "mtime": 1795622800.5295072,
+    "seen": 1796201703.3356757,
+    "ast_hash": "c4ac1082f6791ead5312cde1e4eeb0e6",
+    "semantic_hash": ""
+  },
+  "resources/js/Layouts/mainLayout.jsx": {
+    "mtime": 1796158358.0780144,
+    "seen": 1796201703.3356786,
+    "ast_hash": "3a472d4591101a42e37cf556c16eb02a",
+    "semantic_hash": ""
+  },
+  "resources/js/Layouts/secondLayout.jsx": {
+    "mtime": 1794340828.7827344,
+    "seen": 1796201703.3356814,
+    "ast_hash": "610792d00cc91bd72c1fda5520ce2e9c",
+    "semantic_hash": "610792d00cc91bd72c1fda5520ce2e9c"
+  },
+  "resources/js/Pages/Home/home.jsx": {
+    "mtime": 1796205524.4041443,
+    "seen": 1796205552.439191,
+    "ast_hash": "490dbfca965a2e476d1bb365eb70162d",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/administrasiPenduduk.jsx": {
+    "mtime": 1796203271.2766738,
+    "seen": 1796203295.4522314,
+    "ast_hash": "59c5431e3a9583146813b4b6eabc6467",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/apbDesa.jsx": {
+    "mtime": 1796213479.9187338,
+    "seen": 1796213505.90427,
+    "ast_hash": "5564189d8424dc5c20d2edf77b96a7c8",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/beritaDesa.jsx": {
+    "mtime": 1796207407.1821969,
+    "seen": 1796207510.4285026,
+    "ast_hash": "45f80a189a5b9ec8dc44a9f9914bc802",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/header.jsx": {
+    "mtime": 1796201334.264088,
+    "seen": 1796201703.3357017,
+    "ast_hash": "cd55e42c5ef2971f15ce93e12ecec85f",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/option.jsx": {
+    "mtime": 1796234770.9443455,
+    "seen": 1796234959.4519005,
+    "ast_hash": "94ab3ada5405e5187203e268ed47737a",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/organisasi.jsx": {
+    "mtime": 1796201475.1796644,
+    "seen": 1796201703.3357084,
+    "ast_hash": "5df4796db787670a9fe256ceaec6ac47",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/peta.jsx": {
+    "mtime": 1796206572.7569141,
+    "seen": 1796206649.1420858,
+    "ast_hash": "c4ff24f243ddd32fe913806dbb83cf18",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/potensiDesa.jsx": {
+    "mtime": 1796205305.1213222,
+    "seen": 1796205324.6947405,
+    "ast_hash": "cc0d31f14e98e1692a7a1e02644e5cd6",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/sambutan.jsx": {
+    "mtime": 1796201344.8548102,
+    "seen": 1796201703.335718,
+    "ast_hash": "3f77fe7b83cf49111f76934848ee417d",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/cms.jsx": {
+    "mtime": 1796204204.8638265,
+    "seen": 1796204368.4329884,
+    "ast_hash": "942cbde87e88fb70c065c1131caa6d46",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/partials/kelolaBerita.jsx": {
+    "mtime": 1795731089.9167185,
+    "seen": 1796201703.3357275,
+    "ast_hash": "23113ee91747067efd1a3efb019cfa0b",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/partials/profilBeranda.jsx": {
+    "mtime": 1796206555.549968,
+    "seen": 1796206649.1421254,
+    "ast_hash": "b55676b99c2e9d236a2d0aa2763394c3",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/Kependudukan/Kependudukan.jsx": {
+    "mtime": 1796240752.5343769,
+    "seen": 1796240838.8553717,
+    "ast_hash": "5efaf4f9ad1239b172afea2084192358",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/Kependudukan/partials/subPageBansos.jsx": {
+    "mtime": 1796241167.1048977,
+    "seen": 1796241198.9403987,
+    "ast_hash": "26c916d6fd4b0cbeaaecc5e135884dea",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/Kependudukan/partials/subPageKependudukan.jsx": {
+    "mtime": 1795622800.8014815,
+    "seen": 1796201703.3357437,
+    "ast_hash": "916e4fe05c1ba7998960106b749ebbe9",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/Kependudukan/partials/subPageStunting.jsx": {
+    "mtime": 1795622800.8966303,
+    "seen": 1796201703.335747,
+    "ast_hash": "6f569a1308f24380add3bcee0409dcf9",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/apbsDesa.jsx": {
+    "mtime": 1793895867.7413423,
+    "seen": 1796201703.3357499,
+    "ast_hash": "6befdada978832f132c79021de564d4a",
+    "semantic_hash": "6befdada978832f132c79021de564d4a"
+  },
+  "resources/js/Pages/admin/Layanan/listings.jsx": {
+    "mtime": 1793534000.1958337,
+    "seen": 1796201703.3357527,
+    "ast_hash": "9eef7707eb749cba5894a18e22285c64",
+    "semantic_hash": "9eef7707eb749cba5894a18e22285c64"
+  },
+  "resources/js/Pages/admin/Layanan/managementPenyuratan.jsx": {
+    "mtime": 1795895618.2723663,
+    "seen": 1796201703.3357596,
+    "ast_hash": "74b92c89e2fca5fa8be8c3e145c0b02e",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/ppid.jsx": {
+    "mtime": 1795622801.1128511,
+    "seen": 1796201703.3357625,
+    "ast_hash": "742546244e2b525b666244daf7ef27c4",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Sistem/managementUserOperator.jsx": {
+    "mtime": 1794325933.9981377,
+    "seen": 1796201703.3357656,
+    "ast_hash": "fc1860e615c84174394ab6fe5528b26b",
+    "semantic_hash": "fc1860e615c84174394ab6fe5528b26b"
+  },
+  "resources/js/Pages/admin/dashboardPage.jsx": {
+    "mtime": 1796212691.4629564,
+    "seen": 1796212704.288959,
+    "ast_hash": "5a6d4fbf22016ce8f9528554997f8fcb",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/apbs.jsx": {
+    "mtime": 1796215432.020299,
+    "seen": 1796215457.985258,
+    "ast_hash": "896b8b2f9230c728d498aa88b83ab906",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/bansos.jsx": {
+    "mtime": 1796238892.7340927,
+    "seen": 1796239007.5031483,
+    "ast_hash": "78e0ba121dd2f15442a861c86a1921f8",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/BerdasarkanPekerjaan.jsx": {
+    "mtime": 1796213407.1789377,
+    "seen": 1796213505.9043744,
+    "ast_hash": "7e7a3e1aac037085b404cab1f4b9d7de",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/infografisPenduduk.jsx": {
+    "mtime": 1796213407.239545,
+    "seen": 1796213505.9043784,
+    "ast_hash": "58d10bdc4b033f3e43996b5976adf8fc",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/jumlahPenduduk.jsx": {
+    "mtime": 1796213407.2845645,
+    "seen": 1796213505.9043803,
+    "ast_hash": "b527fb47dd7c52b77492e382f4a3c8a9",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/kelompokUmur.jsx": {
+    "mtime": 1796213407.3153596,
+    "seen": 1796213505.9043825,
+    "ast_hash": "2401988c15bc801c664b9abe662aa20a",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/penduduk.jsx": {
+    "mtime": 1796213407.4548872,
+    "seen": 1796213505.9043887,
+    "ast_hash": "83fc3b778316137243a1885e4d38d897",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Sdgs/sdgs.jsx": {
+    "mtime": 1796234073.982957,
+    "seen": 1796234127.5763338,
+    "ast_hash": "3a89ce4cd265f6c07697361f65409315",
+    "semantic_hash": ""
+  },
+  "resources/js/app.jsx": {
+    "mtime": 1796087398.5645504,
+    "seen": 1796201703.3358552,
+    "ast_hash": "353de84bdee3b33023250a43a32d18d6",
+    "semantic_hash": ""
+  },
+  "resources/js/components/Footer.jsx": {
+    "mtime": 1795646716.8701744,
+    "seen": 1796201703.3358574,
+    "ast_hash": "0e76be82c44b49d4dd33408bc71daa8c",
+    "semantic_hash": ""
+  },
+  "resources/js/components/Navbar.jsx": {
+    "mtime": 1796234762.5865445,
+    "seen": 1796234959.4520485,
+    "ast_hash": "3b72f61a577496c3ec8bfda12708ef0a",
+    "semantic_hash": ""
+  },
+  "resources/js/components/NavigationInfografis.jsx": {
+    "mtime": 1796234762.5902636,
+    "seen": 1796234959.4520507,
+    "ast_hash": "91206e9eca25f8a0b90da35d0eed429d",
+    "semantic_hash": ""
+  },
+  "resources/js/components/admin/navBar.jsx": {
+    "mtime": 1796233764.6624904,
+    "seen": 1796234127.5763502,
+    "ast_hash": "8e01d9214d78f144736a3520296c3fe8",
+    "semantic_hash": ""
+  },
+  "resources/js/components/admin/subNavKependudukan.jsx": {
+    "mtime": 1795622795.547027,
+    "seen": 1796201703.3358662,
+    "ast_hash": "3b543469d795d42ec3c4f385f2124235",
+    "semantic_hash": ""
+  },
+  "resources/js/components/admin/topBar.jsx": {
+    "mtime": 1795622795.7136831,
+    "seen": 1796201703.3358688,
+    "ast_hash": "91a55b27d97814df633e6777b0e741df",
+    "semantic_hash": ""
+  },
+  "resources/js/components/admin/uiAtoms.jsx": {
+    "mtime": 1795622795.833704,
+    "seen": 1796201703.3358707,
+    "ast_hash": "f2dbba225a227035f361b2ea74aba0a3",
+    "semantic_hash": ""
+  },
+  "resources/js/components/errorLabels.jsx": {
+    "mtime": 1791832105.2969184,
+    "seen": 1796201703.3358755,
+    "ast_hash": "7a3b57050845bc904594402aecf853c3",
+    "semantic_hash": "7a3b57050845bc904594402aecf853c3"
+  },
+  "resources/js/components/inputSearchCostome.jsx": {
+    "mtime": 1793465799.756029,
+    "seen": 1796201703.335878,
+    "ast_hash": "022e2b835d0f2b4a084549d0ad309343",
+    "semantic_hash": "022e2b835d0f2b4a084549d0ad309343"
+  },
+  "resources/js/components/isDeleteConfirms.jsx": {
+    "mtime": 1795639378.6177728,
+    "seen": 1796201703.3358805,
+    "ast_hash": "64aa34ef72c6f5bb5efbf7823a442ae6",
+    "semantic_hash": ""
+  },
+  "resources/js/components/listings/iconMarker.jsx": {
+    "mtime": 1793357242.5579169,
+    "seen": 1796201703.3358827,
+    "ast_hash": "fac7a0990064275407990b7faf48b5b9",
+    "semantic_hash": "fac7a0990064275407990b7faf48b5b9"
+  },
+  "resources/js/components/listings/maps.jsx": {
+    "mtime": 1793462271.688016,
+    "seen": 1796201703.3358848,
+    "ast_hash": "9adc8b017b4f607db994b8bca4e0bb2b",
+    "semantic_hash": "9adc8b017b4f607db994b8bca4e0bb2b"
+  },
+  "resources/js/components/listings/popUp.jsx": {
+    "mtime": 1793362071.7079616,
+    "seen": 1796201703.3358872,
+    "ast_hash": "fdc049539ff1a4f238d1ce58a665af99",
+    "semantic_hash": "fdc049539ff1a4f238d1ce58a665af99"
+  },
+  "resources/js/components/loadingDelete.jsx": {
+    "mtime": 1792440721.083944,
+    "seen": 1796201703.335889,
+    "ast_hash": "69e4b287c89ad4ad275f071800ac8539",
+    "semantic_hash": "69e4b287c89ad4ad275f071800ac8539"
+  },
+  "resources/js/components/loadingSearch.jsx": {
+    "mtime": 1792159457.4226384,
+    "seen": 1796201703.335891,
+    "ast_hash": "c6a919fa4219d687e5a5cc24f29267d8",
+    "semantic_hash": "c6a919fa4219d687e5a5cc24f29267d8"
+  },
+  "resources/js/components/loadingSubmit.jsx": {
+    "mtime": 1793960165.9579968,
+    "seen": 1796201703.335896,
+    "ast_hash": "4c8297817e6a8437e1173ef46fdc3f01",
+    "semantic_hash": "4c8297817e6a8437e1173ef46fdc3f01"
+  },
+  "resources/js/components/noDataState.jsx": {
+    "mtime": 1791875660.6960688,
+    "seen": 1796201703.335899,
+    "ast_hash": "30d1df837bb5b0522120949fe828adae",
+    "semantic_hash": "30d1df837bb5b0522120949fe828adae"
+  },
+  "resources/js/components/pagination.jsx": {
+    "mtime": 1795725216.6362305,
+    "seen": 1796201703.335902,
+    "ast_hash": "cf4375f9600902029abcb60f077dfb49",
+    "semantic_hash": ""
+  },
+  "resources/js/components/popUpMarker.jsx": {
+    "mtime": 1793219199.6668448,
+    "seen": 1796201703.3359046,
+    "ast_hash": "d0260016ab4a1514a4c4b4031d1f807c",
+    "semantic_hash": "d0260016ab4a1514a4c4b4031d1f807c"
+  },
+  "resources/js/components/predikShareUi.jsx": {
+    "mtime": 1792577212.462032,
+    "seen": 1796201703.3359077,
+    "ast_hash": "17eedcf8ab73c54ef2f1683fbb67a0fc",
+    "semantic_hash": "17eedcf8ab73c54ef2f1683fbb67a0fc"
+  },
+  "resources/js/components/progresUpload.jsx": {
+    "mtime": 1794593125.2266705,
+    "seen": 1796201703.3359103,
+    "ast_hash": "ec65383cbf0c3de773f2ad7319afc3ef",
+    "semantic_hash": "ec65383cbf0c3de773f2ad7319afc3ef"
+  },
+  "resources/js/components/selectedDropDown.jsx": {
+    "mtime": 1795713876.6174848,
+    "seen": 1796201703.3359163,
+    "ast_hash": "3fbbb45eee05e339bdb8495650495953",
+    "semantic_hash": ""
+  },
+  "resources/js/components/showPdf.jsx": {
+    "mtime": 1795622796.270048,
+    "seen": 1796201703.335919,
+    "ast_hash": "0c96a4b393319fadfb73639df3b9489a",
+    "semantic_hash": ""
+  },
+  "resources/js/components/templateForm.jsx": {
+    "mtime": 1796132838.7612145,
+    "seen": 1796201703.3359253,
+    "ast_hash": "325c4c0420c9b0ddd33bb8e265667a21",
+    "semantic_hash": ""
+  },
+  "resources/js/components/templateModalManagement.jsx": {
+    "mtime": 1795622796.5981665,
+    "seen": 1796201703.3359282,
+    "ast_hash": "45c5cb16d4bc14082b884c5fa46f2d66",
+    "semantic_hash": ""
+  },
+  "resources/js/components/toas.jsx": {
+    "mtime": 1796141167.6882737,
+    "seen": 1796201703.3359308,
+    "ast_hash": "9d379a6d00b458fb26733999b855c275",
+    "semantic_hash": ""
+  },
+  "resources/js/data/bonne-bonne.json": {
+    "mtime": 1793028644.600911,
+    "seen": 1795367470.722282,
+    "ast_hash": "2717724975e0d4c5894e8e30bb21a331",
+    "semantic_hash": "2717724975e0d4c5894e8e30bb21a331"
+  },
+  "resources/js/features/DragableActionButton/components/buttonShowPengajuanSurat.jsx": {
+    "mtime": 1794574174.5526688,
+    "seen": 1796201703.3359442,
+    "ast_hash": "524606608f6f2252984eda5161d02ae5",
+    "semantic_hash": "524606608f6f2252984eda5161d02ae5"
+  },
+  "resources/js/features/DragableActionButton/hooks/dragable.js": {
+    "mtime": 1795561244.689744,
+    "seen": 1796201703.3359478,
+    "ast_hash": "f686478eccc9671c38ced545a18a0a2d",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ManagementUser/components/actionManagementUser.jsx": {
+    "mtime": 1794334542.978472,
+    "seen": 1796201703.335951,
+    "ast_hash": "0ddccae260960aebfbf5d13e58969311",
+    "semantic_hash": "0ddccae260960aebfbf5d13e58969311"
+  },
+  "resources/js/features/ManagementUser/components/addAparaturUser.jsx": {
+    "mtime": 1795622798.8290048,
+    "seen": 1796201703.3359547,
+    "ast_hash": "7b43ba3c538207445737e36e971b0f78",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ManagementUser/components/matriksUserSistem.jsx": {
+    "mtime": 1794228483.1053169,
+    "seen": 1796201703.3359575,
+    "ast_hash": "febdc44877dbde3310b76ab356286b01",
+    "semantic_hash": "febdc44877dbde3310b76ab356286b01"
+  },
+  "resources/js/features/ManagementUser/components/ringkasanAkunOperator.jsx": {
+    "mtime": 1794226853.2633584,
+    "seen": 1796201703.3359606,
+    "ast_hash": "815d9eb1c84d336a4d2e4e53311e2268",
+    "semantic_hash": "815d9eb1c84d336a4d2e4e53311e2268"
+  },
+  "resources/js/features/ManagementUser/components/skeletonManagementUser.jsx": {
+    "mtime": 1795622798.916464,
+    "seen": 1796201703.3359635,
+    "ast_hash": "b816cde59906e5ed05ca7de87c0b5a91",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ManagementUser/components/tableDaftarUser.jsx": {
+    "mtime": 1795622798.9908223,
+    "seen": 1796201703.3359668,
+    "ast_hash": "f178ed037c0485e8d1d95dbb72ee4820",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ManagementUser/components/tandaTangan.jsx": {
+    "mtime": 1795107048.5433087,
+    "seen": 1796201703.3359692,
+    "ast_hash": "9df5e4cceb44cc59b9803008059f11cb",
+    "semantic_hash": "9df5e4cceb44cc59b9803008059f11cb"
+  },
+  "resources/js/features/ManagementUser/components/updatePassword.jsx": {
+    "mtime": 1795622799.149664,
+    "seen": 1796201703.3359723,
+    "ast_hash": "1b58c829c09c4c6f46f72dbf9b1f05a6",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ManagementUser/hooks/useAddAparaturUser.js": {
+    "mtime": 1794322158.579136,
+    "seen": 1796201703.3359754,
+    "ast_hash": "aa7a10079c39b234d0e8057eee32b83c",
+    "semantic_hash": "aa7a10079c39b234d0e8057eee32b83c"
+  },
+  "resources/js/features/ManagementUser/hooks/useFilterUser.js": {
+    "mtime": 1794230444.664824,
+    "seen": 1796201703.3359785,
+    "ast_hash": "96a64a7e2142e366043ea10294d75617",
+    "semantic_hash": "96a64a7e2142e366043ea10294d75617"
+  },
+  "resources/js/features/ManagementUser/hooks/useUpdatePassword.js": {
+    "mtime": 1794334308.143248,
+    "seen": 1796201703.3359811,
+    "ast_hash": "3a5c68b24c97c6ba1ce37dcfb0b7d2d4",
+    "semantic_hash": "3a5c68b24c97c6ba1ce37dcfb0b7d2d4"
+  },
+  "resources/js/features/ManagementUser/utils/helperManagement.js": {
+    "mtime": 1794217121.5287871,
+    "seen": 1796201703.3359842,
+    "ast_hash": "1e14e88d40aeea85fb2ca2eedf08a1f5",
+    "semantic_hash": "1e14e88d40aeea85fb2ca2eedf08a1f5"
+  },
+  "resources/js/features/apbs/components/actionKelompok.jsx": {
+    "mtime": 1793794422.656816,
+    "seen": 1796201703.3359876,
+    "ast_hash": "5bd5cc6bbfd44a59b4375c58de119255",
+    "semantic_hash": "5bd5cc6bbfd44a59b4375c58de119255"
+  },
+  "resources/js/features/apbs/components/actionUraian.jsx": {
+    "mtime": 1793815803.8340287,
+    "seen": 1796201703.3359902,
+    "ast_hash": "e6bf030f24ec2b3bf83f2942eb3d71fc",
+    "semantic_hash": "e6bf030f24ec2b3bf83f2942eb3d71fc"
+  },
+  "resources/js/features/apbs/components/addKelompok.jsx": {
+    "mtime": 1795622796.6829824,
+    "seen": 1796201703.3359935,
+    "ast_hash": "1a2f90765603affbe851f8e9003d9421",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/components/addRincian.jsx": {
+    "mtime": 1795622796.764248,
+    "seen": 1796201703.3359964,
+    "ast_hash": "b799e274656e351b4b1d1493f09e5398",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/components/danaUI.jsx": {
+    "mtime": 1793740182.4495344,
+    "seen": 1796201703.3359995,
+    "ast_hash": "69fe5823565950ef3ef94f89208fc714",
+    "semantic_hash": "69fe5823565950ef3ef94f89208fc714"
+  },
+  "resources/js/features/apbs/components/skeleton2.jsx": {
+    "mtime": 1795622796.8314447,
+    "seen": 1796201703.3360026,
+    "ast_hash": "62212af11b708a4a757e23262ded2a49",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/components/skeletonApbsDesa.jsx": {
+    "mtime": 1795622796.9283056,
+    "seen": 1796201703.3360054,
+    "ast_hash": "ee4ef105cfa1b98aa68a11e2f642ed29",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/components/tableKelompok.jsx": {
+    "mtime": 1795622797.0431552,
+    "seen": 1796201703.3360085,
+    "ast_hash": "731333ec7a6d2a7a403467134b24fdbe",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/components/uiKelompok.jsx": {
+    "mtime": 1795622797.1408975,
+    "seen": 1796201703.3360112,
+    "ast_hash": "7286e5e480f7ae8510e5e5673f4be937",
+    "semantic_hash": ""
+  },
+  "resources/js/features/apbs/hooks/filter.js": {
+    "mtime": 1793875577.2611072,
+    "seen": 1796201703.336014,
+    "ast_hash": "0f0b70ade995ee4b23e6db91181ec5bf",
+    "semantic_hash": "0f0b70ade995ee4b23e6db91181ec5bf"
+  },
+  "resources/js/features/apbs/hooks/kalkulasiDana.js": {
+    "mtime": 1793739713.461456,
+    "seen": 1796201703.3360171,
+    "ast_hash": "94d0002837bc159a41adc1fcbd515bf2",
+    "semantic_hash": "94d0002837bc159a41adc1fcbd515bf2"
+  },
+  "resources/js/features/apbs/hooks/useAddKelompok.js": {
+    "mtime": 1793795855.6582625,
+    "seen": 1796201703.33602,
+    "ast_hash": "94060cb529cb71c688b524f0dbebd2e3",
+    "semantic_hash": "94060cb529cb71c688b524f0dbebd2e3"
+  },
+  "resources/js/features/apbs/hooks/useAddRincian.js": {
+    "mtime": 1793818634.8934095,
+    "seen": 1796201703.3360229,
+    "ast_hash": "5171bfde3da43d3d5bf9c4e98b746dca",
+    "semantic_hash": "5171bfde3da43d3d5bf9c4e98b746dca"
+  },
+  "resources/js/features/authentication/components/loginForm.jsx": {
+    "mtime": 1796154058.8982737,
+    "seen": 1796201703.336026,
+    "ast_hash": "7e6c78492d0af219c210879590d3dcca",
+    "semantic_hash": ""
+  },
+  "resources/js/features/authentication/hooks/useLogin.js": {
+    "mtime": 1796154186.4976976,
+    "seen": 1796201703.3360288,
+    "ast_hash": "577f0ddc16f093ccf420e302668f940b",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/changePenetapan.jsx": {
+    "mtime": 1793006405.7551231,
+    "seen": 1796201703.3360312,
+    "ast_hash": "0284e31bba08f13cff4316333f5f15b1",
+    "semantic_hash": "0284e31bba08f13cff4316333f5f15b1"
+  },
+  "resources/js/features/bansos/components/customeFilterPenerimaProgram.jsx": {
+    "mtime": 1795622797.3122385,
+    "seen": 1796201703.3360343,
+    "ast_hash": "4d85ccdcbaf0e713d2331581755b8d0e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/emptyProgramsBansos.jsx": {
+    "mtime": 1795622797.4148064,
+    "seen": 1796201703.3360372,
+    "ast_hash": "192584c075e1598b45120770aa773a88",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/formTambahProgramsBansos.jsx": {
+    "mtime": 1795622797.4916463,
+    "seen": 1796201703.3360395,
+    "ast_hash": "0dedf811da0590ec286f3707da6b4668",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/iconSelectionBansos.jsx": {
+    "mtime": 1792945252.3363633,
+    "seen": 1796201703.3360422,
+    "ast_hash": "fe0175461c2fe1c3258a3a29097d2dfa",
+    "semantic_hash": "fe0175461c2fe1c3258a3a29097d2dfa"
+  },
+  "resources/js/features/bansos/components/modalUbahStatus.jsx": {
+    "mtime": 1792395573.9845424,
+    "seen": 1796201703.3360457,
+    "ast_hash": "9b7d597e03c3406581944831ba73fd74",
+    "semantic_hash": "9b7d597e03c3406581944831ba73fd74"
+  },
+  "resources/js/features/bansos/components/penerimaBansosTable.jsx": {
+    "mtime": 1795622797.5887792,
+    "seen": 1796201703.3360484,
+    "ast_hash": "13f586791ef5edd08591865797f2101b",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/programsTable.jsx": {
+    "mtime": 1795622797.6907167,
+    "seen": 1796201703.3360517,
+    "ast_hash": "76befdbb438d8862f798141656ed5e68",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/skeletonBansos.jsx": {
+    "mtime": 1796240782.9344137,
+    "seen": 1796240838.855625,
+    "ast_hash": "9e515be91e9e82258590dd8698b8ab01",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/components/updatePenerimaBansos.jsx": {
+    "mtime": 1792439608.6202047,
+    "seen": 1796201703.3360574,
+    "ast_hash": "b62246cc277009ac6443f068a3f3ff8b",
+    "semantic_hash": "b62246cc277009ac6443f068a3f3ff8b"
+  },
+  "resources/js/features/bansos/components/usulanBansos.jsx": {
+    "mtime": 1795622797.8477025,
+    "seen": 1796201703.33606,
+    "ast_hash": "5cbf6abab08164e2ba5e8784a6899841",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/hooks/kalkulasiPenerimaBansos.js": {
+    "mtime": 1792920737.4737008,
+    "seen": 1796201703.3360631,
+    "ast_hash": "5e3e285e54f589c243453278a4e79321",
+    "semantic_hash": "5e3e285e54f589c243453278a4e79321"
+  },
+  "resources/js/features/bansos/hooks/searchPenerimaBansos.js": {
+    "mtime": 1796212691.4629564,
+    "seen": 1796212704.289353,
+    "ast_hash": "2930027df1dced5f6ca9f6acb7847b74",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/hooks/useAddPrograms.js": {
+    "mtime": 1792943858.1500623,
+    "seen": 1796201703.3360689,
+    "ast_hash": "d2710536dc00fb6326173e2cd359ec62",
+    "semantic_hash": "d2710536dc00fb6326173e2cd359ec62"
+  },
+  "resources/js/features/bansos/hooks/useAddUsulanBansos.js": {
+    "mtime": 1793006688.5662944,
+    "seen": 1796201703.336072,
+    "ast_hash": "3cdf12e455e20675458e77ae9482ca3e",
+    "semantic_hash": "3cdf12e455e20675458e77ae9482ca3e"
+  },
+  "resources/js/features/bansos/layouts/formBansos.jsx": {
+    "mtime": 1795622797.92532,
+    "seen": 1796201703.3360748,
+    "ast_hash": "8fa5a9d045afa600949126a4fd81b640",
+    "semantic_hash": ""
+  },
+  "resources/js/features/bansos/services/changePenetapan.js": {
+    "mtime": 1793006564.6226127,
+    "seen": 1796201703.3360775,
+    "ast_hash": "829c817e5cac219053d5f1f812a81d4e",
+    "semantic_hash": "829c817e5cac219053d5f1f812a81d4e"
+  },
+  "resources/js/features/kependudukan/components/actionKependudukan.jsx": {
+    "mtime": 1792866554.1839905,
+    "seen": 1796201703.3361554,
+    "ast_hash": "a5c898d7eeafc4745ca8cd68d81fcd83",
+    "semantic_hash": "a5c898d7eeafc4745ca8cd68d81fcd83"
+  },
+  "resources/js/features/kependudukan/components/formMutasiPenduduk.jsx": {
+    "mtime": 1795622797.9987104,
+    "seen": 1796201703.3361707,
+    "ast_hash": "1b05ba3637204efcae6e22ad944e5464",
+    "semantic_hash": ""
+  },
+  "resources/js/features/kependudukan/components/skeletonKependudukan.jsx": {
+    "mtime": 1795622798.066912,
+    "seen": 1796201703.336173,
+    "ast_hash": "98af00362c03a22909bd3ebb57fa76ac",
+    "semantic_hash": ""
+  },
+  "resources/js/features/kependudukan/components/tambahKependudukan.jsx": {
+    "mtime": 1795622798.1351664,
+    "seen": 1796201703.3361754,
+    "ast_hash": "637c5bd6ae2a387a47b2d4bc92abf25f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/kependudukan/hooks/addPenduduk.js": {
+    "mtime": 1794819352.582072,
+    "seen": 1796201703.3361776,
+    "ast_hash": "152108c981b4fa6a5b96e81e6b64f0ee",
+    "semantic_hash": "152108c981b4fa6a5b96e81e6b64f0ee"
+  },
+  "resources/js/features/kependudukan/hooks/deleterKependudukan.js": {
+    "mtime": 1791659603.6721072,
+    "seen": 1796201703.3361814,
+    "ast_hash": "09452ef827ed08eb4cd1f9fc9246f109",
+    "semantic_hash": "09452ef827ed08eb4cd1f9fc9246f109"
+  },
+  "resources/js/features/kependudukan/hooks/kalkulasiPenduduk.js": {
+    "mtime": 1796203452.1131346,
+    "seen": 1796203645.467935,
+    "ast_hash": "604879bce720d59727240ecad62115a3",
+    "semantic_hash": ""
+  },
+  "resources/js/features/kependudukan/hooks/searchKependudkan.js": {
+    "mtime": 1793122724.199304,
+    "seen": 1796201703.3361871,
+    "ast_hash": "8b63971eafd4949fe09b8462fb78d1f4",
+    "semantic_hash": "8b63971eafd4949fe09b8462fb78d1f4"
+  },
+  "resources/js/features/kependudukan/hooks/updateMutasi.js": {
+    "mtime": 1792862232.467176,
+    "seen": 1796201703.33619,
+    "ast_hash": "24ae66e29ff49f2b956efb1d67a78a8b",
+    "semantic_hash": "24ae66e29ff49f2b956efb1d67a78a8b"
+  },
+  "resources/js/features/kependudukan/layouts/tambahPenduduk.jsx": {
+    "mtime": 1795622798.215608,
+    "seen": 1796201703.3361928,
+    "ast_hash": "3f92ed13117c9b0ad68ef156ffc44040",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/components/actionListings.jsx": {
+    "mtime": 1793533351.9095297,
+    "seen": 1796201703.3361952,
+    "ast_hash": "e2a29ee8f8eb996b629793f57f7dee6d",
+    "semantic_hash": "e2a29ee8f8eb996b629793f57f7dee6d"
+  },
+  "resources/js/features/listings/components/actionManagement.jsx": {
+    "mtime": 1793544283.7201664,
+    "seen": 1796201703.3361979,
+    "ast_hash": "f107d133963da285691553ffc3f57a73",
+    "semantic_hash": "f107d133963da285691553ffc3f57a73"
+  },
+  "resources/js/features/listings/components/addKategori.jsx": {
+    "mtime": 1795622798.2920144,
+    "seen": 1796201703.3362005,
+    "ast_hash": "3fd86707209c3796eeda960778322ed0",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/components/addListings.jsx": {
+    "mtime": 1795622798.3644383,
+    "seen": 1796201703.3362033,
+    "ast_hash": "3f849dc10662325a77773b858d37491a",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/components/daftarListings.jsx": {
+    "mtime": 1793530349.0907776,
+    "seen": 1796201703.3362057,
+    "ast_hash": "cfbe15d7eea735a06d1b64739a89c9ab",
+    "semantic_hash": "cfbe15d7eea735a06d1b64739a89c9ab"
+  },
+  "resources/js/features/listings/components/managementKategori.jsx": {
+    "mtime": 1795622798.4356928,
+    "seen": 1796201703.3362086,
+    "ast_hash": "5d8801a929d9d51ef247280cf4c4516e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/components/maps.jsx": {
+    "mtime": 1793448472.8921056,
+    "seen": 1796201703.3362117,
+    "ast_hash": "ecbb9960112b06c9dad953a6df47ac23",
+    "semantic_hash": "ecbb9960112b06c9dad953a6df47ac23"
+  },
+  "resources/js/features/listings/components/searchkategori.jsx": {
+    "mtime": 1795622798.5212417,
+    "seen": 1796201703.3362145,
+    "ast_hash": "52e5867105528dade1b9a25e59e26394",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/components/skeletonListings.jsx": {
+    "mtime": 1795622798.7375135,
+    "seen": 1796201703.336218,
+    "ast_hash": "09d0e5d1ccb545f7465081e7216ab79f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/listings/hooks/useAddKategori.js": {
+    "mtime": 1793544890.7674272,
+    "seen": 1796201703.3362212,
+    "ast_hash": "2ed546aba8bd1cfb00aa6d029f9d91a3",
+    "semantic_hash": "2ed546aba8bd1cfb00aa6d029f9d91a3"
+  },
+  "resources/js/features/listings/hooks/useAddListings.js": {
+    "mtime": 1793376268.593096,
+    "seen": 1796201703.336224,
+    "ast_hash": "1fc7a65039beed52e49a99503882fa3d",
+    "semantic_hash": "1fc7a65039beed52e49a99503882fa3d"
+  },
+  "resources/js/features/listings/hooks/useFilterInputan.js": {
+    "mtime": 1793361109.7490847,
+    "seen": 1796201703.3362267,
+    "ast_hash": "97191e1514bf1779cc8f480932e8729e",
+    "semantic_hash": "97191e1514bf1779cc8f480932e8729e"
+  },
+  "resources/js/features/penyuratan/components/addPermintaanSurat.jsx": {
+    "mtime": 1795643771.928624,
+    "seen": 1796201703.3362699,
+    "ast_hash": "66dfb477a9838b34a6cbf3ce576b0bb4",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/alertSuccesPermintaan.jsx": {
+    "mtime": 1796153405.1877055,
+    "seen": 1796201703.336273,
+    "ast_hash": "5cd23422b6336f0195dad52bf1b0d4b4",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/cardPengajuanSurat.jsx": {
+    "mtime": 1795621622.1926944,
+    "seen": 1796201703.3362758,
+    "ast_hash": "f8a87dae74b1033e4bcfc28f313f8e4d",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/itemSelected.jsx": {
+    "mtime": 1795603026.4449809,
+    "seen": 1796201703.3362806,
+    "ast_hash": "f6207ce448d62a1f309c5ee960a9a820",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/pilihSurat.jsx": {
+    "mtime": 1795622799.5566688,
+    "seen": 1796201703.3362834,
+    "ast_hash": "c1b286120f157e4c434ce876e01c3f16",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/previewDocumentParaf.jsx": {
+    "mtime": 1795622799.6515343,
+    "seen": 1796201703.3362865,
+    "ast_hash": "f66d9fd4748d9c6fc2a22be270775d20",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/previewGambar.jsx": {
+    "mtime": 1795622799.7495313,
+    "seen": 1796201703.3362892,
+    "ast_hash": "0db6e9b1caf54e83e75018e691cdaad8",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/skeletonManagementPenyuratan.jsx": {
+    "mtime": 1794659441.11032,
+    "seen": 1796201703.3362925,
+    "ast_hash": "9a0fb74723c03332540daddfcf3ccb0b",
+    "semantic_hash": "9a0fb74723c03332540daddfcf3ccb0b"
+  },
+  "resources/js/features/penyuratan/components/tolak_surat.jsx": {
+    "mtime": 1795622799.836888,
+    "seen": 1796201703.3362954,
+    "ast_hash": "72242131aad2f5eb4f13b73c78c502c1",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/ttdPerwakilan.jsx": {
+    "mtime": 1795624008.8721168,
+    "seen": 1796201703.3362985,
+    "ast_hash": "13d6b0d37ac896eba40d9d749610439e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/verifikasi_surat.jsx": {
+    "mtime": 1795622799.990768,
+    "seen": 1796201703.3363013,
+    "ast_hash": "23d7435da64909996a0c283ec71e7023",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/hooks/handle_management_penyuratan.js": {
+    "mtime": 1796158348.375816,
+    "seen": 1796201703.336304,
+    "ast_hash": "60231667c103b7d9710c001dfb860225",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/hooks/helperHooksPenyuratan.js": {
+    "mtime": 1795622327.750616,
+    "seen": 1796201703.336306,
+    "ast_hash": "53480d14d0aa7af92e547f1c3394a793",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/hooks/sendNotificationWa.js": {
+    "mtime": 1794759397.175536,
+    "seen": 1796201703.3363092,
+    "ast_hash": "656e9572e6afe101d34c9dcf97343b22",
+    "semantic_hash": "656e9572e6afe101d34c9dcf97343b22"
+  },
+  "resources/js/features/penyuratan/hooks/useAddPermintaanSurat.js": {
+    "mtime": 1795533897.5182688,
+    "seen": 1796201703.3363116,
+    "ast_hash": "27e6e7cee11249b4b81d501a3ae1c549",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/hooks/usettdDelegasi.js": {
+    "mtime": 1795029357.315888,
+    "seen": 1796201703.3363147,
+    "ast_hash": "4091a72e911f570cc5c851f52149221b",
+    "semantic_hash": "4091a72e911f570cc5c851f52149221b"
+  },
+  "resources/js/features/penyuratan/services/accDocument.js": {
+    "mtime": 1795559465.4787169,
+    "seen": 1796201703.3363173,
+    "ast_hash": "726c55719e62c80e1c3731c3c556419d",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/utils/objekHelperPenyuratan.js": {
+    "mtime": 1795555775.563872,
+    "seen": 1796201703.3363194,
+    "ast_hash": "eb8ef566ddf27b1c7ba215ec6a798645",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ppid/components/actionDocument.jsx": {
+    "mtime": 1794144560.4332273,
+    "seen": 1796201703.3363223,
+    "ast_hash": "4a29a31b650070934bdc4025a2ea261d",
+    "semantic_hash": "4a29a31b650070934bdc4025a2ea261d"
+  },
+  "resources/js/features/ppid/components/actionSubKategori.jsx": {
+    "mtime": 1794133254.973568,
+    "seen": 1796201703.3363247,
+    "ast_hash": "91d4c6a2d8701a1bd2429b165ebdab74",
+    "semantic_hash": "91d4c6a2d8701a1bd2429b165ebdab74"
+  },
+  "resources/js/features/ppid/components/addDocumentsPpid.jsx": {
+    "mtime": 1795622800.0620897,
+    "seen": 1796201703.3363268,
+    "ast_hash": "a81800f7e974052edd79cdcb6fd6d989",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ppid/components/addSubKategori.jsx": {
+    "mtime": 1795622800.135904,
+    "seen": 1796201703.3363297,
+    "ast_hash": "14b8d405c439b9b2d0d7044993ce3899",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ppid/components/cardTable.jsx": {
+    "mtime": 1795622800.214968,
+    "seen": 1796201703.3363323,
+    "ast_hash": "2063bcbcb3046e4f505e8aac893a1072",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ppid/components/matriksPerbandinganUi.jsx": {
+    "mtime": 1794055363.9224768,
+    "seen": 1796201703.3363347,
+    "ast_hash": "d9df59f3b8bca50466a2d0f851a900fc",
+    "semantic_hash": "d9df59f3b8bca50466a2d0f851a900fc"
+  },
+  "resources/js/features/ppid/components/skeletonPpid.jsx": {
+    "mtime": 1795622800.2933824,
+    "seen": 1796201703.3363378,
+    "ast_hash": "7fe05d7580c4be2b287ff011df647171",
+    "semantic_hash": ""
+  },
+  "resources/js/features/ppid/hooks/useAddDocumentsPpid.js": {
+    "mtime": 1794153165.394416,
+    "seen": 1796201703.3363402,
+    "ast_hash": "aed4e9bf2e40aa257facaf001313c070",
+    "semantic_hash": "aed4e9bf2e40aa257facaf001313c070"
+  },
+  "resources/js/features/ppid/hooks/useAddSubKategori.js": {
+    "mtime": 1794134255.1803312,
+    "seen": 1796201703.3363433,
+    "ast_hash": "a61cf359e1e2a8bc0d3773e5a725872e",
+    "semantic_hash": "a61cf359e1e2a8bc0d3773e5a725872e"
+  },
+  "resources/js/features/ppid/hooks/useManagementDocumentPpid.js": {
+    "mtime": 1794154822.9285088,
+    "seen": 1796201703.336346,
+    "ast_hash": "54cf9d693e647172e88066ead91511bb",
+    "semantic_hash": "54cf9d693e647172e88066ead91511bb"
+  },
+  "resources/js/features/ppid/utils/helperPpid.js": {
+    "mtime": 1793898784.8395967,
+    "seen": 1796201703.3363488,
+    "ast_hash": "de8e1863cd6ed9b6c2bccd21adcf6a92",
+    "semantic_hash": "de8e1863cd6ed9b6c2bccd21adcf6a92"
+  },
+  "resources/js/features/stunting/components/actionStunting.jsx": {
+    "mtime": 1792863834.9338367,
+    "seen": 1796201703.3363984,
+    "ast_hash": "c04466046751f9c29fc19078ec96a896",
+    "semantic_hash": "c04466046751f9c29fc19078ec96a896"
+  },
+  "resources/js/features/stunting/components/addDataPosyandu.jsx": {
+    "mtime": 1795622800.3629537,
+    "seen": 1796201703.3364015,
+    "ast_hash": "a2c2793f63f0a448dddca003fa4cb1e6",
+    "semantic_hash": ""
+  },
+  "resources/js/features/stunting/components/skeleton.jsx": {
+    "mtime": 1795622800.457589,
+    "seen": 1796201703.3364043,
+    "ast_hash": "c4ece23f7c24e26ea3470d33c5d7b7d7",
+    "semantic_hash": ""
+  },
+  "resources/js/features/stunting/components/tablePosyandu.jsx": {
+    "mtime": 1792774024.46376,
+    "seen": 1796201703.3364067,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "resources/js/features/stunting/hooks/filterData.js": {
+    "mtime": 1792779764.4998384,
+    "seen": 1796201703.3364093,
+    "ast_hash": "257a186b19c7a518405437f17a9f16da",
+    "semantic_hash": "257a186b19c7a518405437f17a9f16da"
+  },
+  "resources/js/features/stunting/hooks/kalkulasiData.js": {
+    "mtime": 1792831398.0634289,
+    "seen": 1796201703.3364115,
+    "ast_hash": "0108f13c605ec7b8b093e6d64e4eaf15",
+    "semantic_hash": "0108f13c605ec7b8b093e6d64e4eaf15"
+  },
+  "resources/js/features/stunting/hooks/useAddDataPosyandu.js": {
+    "mtime": 1796212716.9211404,
+    "seen": 1796212728.8917246,
+    "ast_hash": "bedddceb076101bb5bdf35b53e6ef20e",
+    "semantic_hash": ""
+  },
+  "resources/js/services/predicShare.js": {
+    "mtime": 1792833212.63544,
+    "seen": 1796201703.3364189,
+    "ast_hash": "88c60416d765c47c87475fc045b731a7",
+    "semantic_hash": "88c60416d765c47c87475fc045b731a7"
+  },
+  "resources/js/services/request.js": {
+    "mtime": 1793389580.6631713,
+    "seen": 1796201703.336422,
+    "ast_hash": "f4705c1e2a0e2d08343b8bffac225228",
+    "semantic_hash": "f4705c1e2a0e2d08343b8bffac225228"
+  },
+  "resources/js/utils/alertRequest.js": {
+    "mtime": 1790943440.1309552,
+    "seen": 1796201703.3364265,
+    "ast_hash": "b46f1f0b564298f9cfec950886aed331",
+    "semantic_hash": "b46f1f0b564298f9cfec950886aed331"
+  },
+  "resources/js/utils/cekBulan.js": {
+    "mtime": 1792861645.202704,
+    "seen": 1796201703.3364296,
+    "ast_hash": "43f8881274cf52dc946b337deec58ea9",
+    "semantic_hash": "43f8881274cf52dc946b337deec58ea9"
+  },
+  "resources/js/utils/format.js": {
+    "mtime": 1790752594.67412,
+    "seen": 1796201703.3364327,
+    "ast_hash": "1b6ea866c7a71c5997d28c30fbb7a316",
+    "semantic_hash": "1b6ea866c7a71c5997d28c30fbb7a316"
+  },
+  "resources/js/utils/maps.js": {
+    "mtime": 1793356997.8706193,
+    "seen": 1796201703.3364372,
+    "ast_hash": "6936534df35bdd827c9e91b856dcd07b",
+    "semantic_hash": "6936534df35bdd827c9e91b856dcd07b"
+  },
+  "resources/js/utils/time.js": {
+    "mtime": 1793459711.0173233,
+    "seen": 1796201703.3364406,
+    "ast_hash": "4a38426c65ef69b2c94b90fdcacf9f0a",
+    "semantic_hash": "4a38426c65ef69b2c94b90fdcacf9f0a"
+  },
+  "resources/views/app.blade.php": {
+    "mtime": 1792435496.3366354,
+    "seen": 1795367470.7227776,
+    "ast_hash": "b5f689809beb436f14404b1f316420af",
+    "semantic_hash": "b5f689809beb436f14404b1f316420af"
+  },
+  "resources/views/emails/uiEmailKasiPelayanan.blade.php": {
+    "mtime": 1795125934.9056492,
+    "seen": 1795367470.7227826,
+    "ast_hash": "679956c2d4eaa8424842b0868c2598af",
+    "semantic_hash": "679956c2d4eaa8424842b0868c2598af"
+  },
+  "resources/views/emails/uiEmailMasyarakat.blade.php": {
+    "mtime": 1795046068.1237638,
+    "seen": 1795367470.7227855,
+    "ast_hash": "4e9e74d0dfa94c22724ec29c39ecd72c",
+    "semantic_hash": "4e9e74d0dfa94c22724ec29c39ecd72c"
+  },
+  "routes/console.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.722789,
+    "ast_hash": "3c6ce2e6d16444282b24a9aa63885563",
+    "semantic_hash": "3c6ce2e6d16444282b24a9aa63885563"
+  },
+  "routes/web.php": {
+    "mtime": 1796238551.875047,
+    "seen": 1796239007.5036852,
+    "ast_hash": "c5855b8f6301cc57bb2d4be8cd960db7",
+    "semantic_hash": ""
+  },
+  "tests/Feature/ExampleTest.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.722795,
+    "ast_hash": "0f4d91c9c5bbcd4e2f46cf885acb7fb6",
+    "semantic_hash": "0f4d91c9c5bbcd4e2f46cf885acb7fb6"
+  },
+  "tests/TestCase.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7227979,
+    "ast_hash": "7e567dc27e68d5b57bae16af07f68907",
+    "semantic_hash": "7e567dc27e68d5b57bae16af07f68907"
+  },
+  "tests/Unit/ExampleTest.php": {
+    "mtime": 1787675219.0,
+    "seen": 1795367470.7228005,
+    "ast_hash": "3f679e9508c834f0ad95943455fcd836",
+    "semantic_hash": "3f679e9508c834f0ad95943455fcd836"
+  },
+  "vite.config.js": {
+    "mtime": 1788856052.4493456,
+    "seen": 1796201703.3365037,
+    "ast_hash": "30261fb6fc4d7902b051550b8286e313",
+    "semantic_hash": "30261fb6fc4d7902b051550b8286e313"
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1795367309.865735,
+    "seen": 1795368052.168527,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1787675219.0,
+    "seen": 1795368052.1685288,
+    "ast_hash": "4b049823bd463671a9cbbe6d0fd9a302",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795367309.3439555,
+    "seen": 1795368052.1685305,
+    "ast_hash": "88a2bf99e75d2c7d5017147110b0494a",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1787675219.0,
+    "seen": 1795368052.1685317,
+    "ast_hash": "d2661a31fed7f254f5b7d3b6fe19330a",
+    "semantic_hash": ""
+  },
+  "public/robots.txt": {
+    "mtime": 1787675219.0,
+    "seen": 1795368052.1685333,
+    "ast_hash": "b6216d61c03e6ce0c9aea6ca7808f7ca",
+    "semantic_hash": ""
+  },
+  "public/img/Infografis.webp": {
+    "mtime": 1789224494.7836368,
+    "seen": 1795368052.1685345,
+    "ast_hash": "1bc39dcde4b1ef89b03c52468a47ed29",
+    "semantic_hash": ""
+  },
+  "public/img/Logo_Kementerian_Desa_dan_Pembangunan_Daerah_Tertinggal_Republik_Indonesia_(2024).svg.webp": {
+    "mtime": 1783607186.1465864,
+    "seen": 1795368052.168536,
+    "ast_hash": "b497d2babfe5e29974d42314633024bc",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS1.webp": {
+    "mtime": 1790021953.1372716,
+    "seen": 1795368052.1685376,
+    "ast_hash": "652719283bd751494718999392ce1eb5",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS10.webp": {
+    "mtime": 1790111569.6005137,
+    "seen": 1795368052.1685388,
+    "ast_hash": "c5b651d5482da1bfddb5cdf3ab8f3ac1",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS11.webp": {
+    "mtime": 1790111643.1862621,
+    "seen": 1795368052.1685405,
+    "ast_hash": "5d86441dc5682518878aecb94375e276",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS12.webp": {
+    "mtime": 1790111668.607381,
+    "seen": 1795368052.168542,
+    "ast_hash": "4c9d89e2271503126dc14e05980207bb",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS13.webp": {
+    "mtime": 1790111688.791315,
+    "seen": 1795368052.1685436,
+    "ast_hash": "a109fad4ff9ffbe1d303f7d62283f42b",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS14.webp": {
+    "mtime": 1790111718.3859982,
+    "seen": 1795368052.168545,
+    "ast_hash": "67dfd28aa9fa73262ab8cefbdb391a8b",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS15.webp": {
+    "mtime": 1790111798.51592,
+    "seen": 1795368052.1685467,
+    "ast_hash": "56942854252b6c335f0d37033cdbe7d9",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS16.webp": {
+    "mtime": 1790111817.3385808,
+    "seen": 1795368052.168548,
+    "ast_hash": "6990b1cf8afe4999d67d6f0b3692d9d6",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS17.webp": {
+    "mtime": 1790111841.7166107,
+    "seen": 1795368052.1685493,
+    "ast_hash": "a28871d8f5aa9c608ec0d720f1f74c92",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS18.webp": {
+    "mtime": 1790111861.457372,
+    "seen": 1795368052.168551,
+    "ast_hash": "fe44da876971f3f2fa2d28afdf68cc32",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS2.webp": {
+    "mtime": 1790111283.9796345,
+    "seen": 1795368052.1685522,
+    "ast_hash": "f48565ad5cf57eeb6720679a0fe0a8c7",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS3.webp": {
+    "mtime": 1790111335.5398595,
+    "seen": 1795368052.1685538,
+    "ast_hash": "ace6cb4dfe3963981baabbed8ffeb79b",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS4.webp": {
+    "mtime": 1790111359.2081552,
+    "seen": 1795368052.1685555,
+    "ast_hash": "bc9e7c6fdc45e97b078d82a5b4fcd8ed",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS5.webp": {
+    "mtime": 1790111381.3418682,
+    "seen": 1795368052.1685572,
+    "ast_hash": "0f7e47a22edf215c9c3e9e90998a6aed",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS6.webp": {
+    "mtime": 1790111401.1657746,
+    "seen": 1795368052.1685588,
+    "ast_hash": "e19985670e1b3d37cb9536c5c15c83df",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS7.webp": {
+    "mtime": 1790111478.6359315,
+    "seen": 1795368052.1685603,
+    "ast_hash": "d97dc34b8e531e367411c03c9298a9a2",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS8.webp": {
+    "mtime": 1790111532.1049533,
+    "seen": 1795368052.1685617,
+    "ast_hash": "30d12f405dcb7f844bc7d25f20165657",
+    "semantic_hash": ""
+  },
+  "public/img/SDGS9.webp": {
+    "mtime": 1790111548.6106482,
+    "seen": 1795368052.1685631,
+    "ast_hash": "808f939a0b4dc79d3a0676f17bde5515",
+    "semantic_hash": ""
+  },
+  "public/img/apbDesa.png": {
+    "mtime": 1783612410.6363797,
+    "seen": 1795368052.1685648,
+    "ast_hash": "fc8791b568eb543fd3a16841f1924d1c",
+    "semantic_hash": ""
+  },
+  "public/img/backgroundPutih.png": {
+    "mtime": 1794831545.716383,
+    "seen": 1795368052.1685662,
+    "ast_hash": "fa86675639f749c77e0d257c5b66b52d",
+    "semantic_hash": ""
+  },
+  "public/img/gambarDesaBonneBonne.jpg": {
+    "mtime": 1783604657.1414404,
+    "seen": 1795368052.168568,
+    "ast_hash": "24b7f45f227d1c64958e201ddaf52c48",
+    "semantic_hash": ""
+  },
+  "public/img/logo-polman.png": {
+    "mtime": 1794764831.462742,
+    "seen": 1795368052.1685696,
+    "ast_hash": "0de3c6aa58d7e69ea200810ec90fe263",
+    "semantic_hash": ""
+  },
+  "public/img/pngtree-kepala-daerah-png-image_6358748.png": {
+    "mtime": 1785829895.346229,
+    "seen": 1795368052.1685712,
+    "ast_hash": "9c71b3c61e6f88b6ef3009a8cd3f4bd8",
+    "semantic_hash": ""
+  },
+  "public/svg/APBSdes.svg": {
+    "mtime": 1789223814.336733,
+    "seen": 1795368052.168573,
+    "ast_hash": "6a6730f9db1465476e03e969449a55f6",
+    "semantic_hash": ""
+  },
+  "public/svg/Bansos.svg": {
+    "mtime": 1789223906.7498372,
+    "seen": 1795368052.168574,
+    "ast_hash": "ec7eb53b6fadf5f0a0e15e3243d211ff",
+    "semantic_hash": ""
+  },
+  "public/svg/Penduduk.svg": {
+    "mtime": 1789223532.215891,
+    "seen": 1795368052.168577,
+    "ast_hash": "7643537a5fdac86d2a9e984e14239582",
+    "semantic_hash": ""
+  },
+  "public/svg/SDGs.svg": {
+    "mtime": 1789223983.964012,
+    "seen": 1795368052.1685786,
+    "ast_hash": "c3095217c9397943f2ca3fb04302ca31",
+    "semantic_hash": ""
+  },
+  "public/svg/Stunting.svg": {
+    "mtime": 1789224125.2888486,
+    "seen": 1795368052.1685798,
+    "ast_hash": "f4df7447c420883574ed531ad6506a4b",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/addPengikutSuratPindah.jsx": {
+    "mtime": 1795538799.5300255,
+    "seen": 1796201703.3362672,
+    "ast_hash": "6d9e41d0bd35c8a179a9b1c7635c9738",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/skbm.blade.php": {
+    "mtime": 1795429997.3275182,
+    "seen": 1795453736.6132312,
+    "ast_hash": "0b8e312570f60f1fab971b0a75bdef7e",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/skd.blade.php": {
+    "mtime": 1795429926.6527479,
+    "seen": 1795453736.6132345,
+    "ast_hash": "37bf7e6e233411ff9ea0093ee9bbd04c",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/skkb.blade.php": {
+    "mtime": 1795424005.2114277,
+    "seen": 1795453736.613237,
+    "ast_hash": "5d741afea9d2d77db7ef01be0a528b0f",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/skpd.blade.php": {
+    "mtime": 1795550289.4730885,
+    "seen": 1795552524.6318128,
+    "ast_hash": "82a2a67d5256276b1d453d05a7e1bbde",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/skph.blade.php": {
+    "mtime": 1795554374.6338682,
+    "seen": 1795554462.4222493,
+    "ast_hash": "65b527274421597eda487f2bd7886c01",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/sktm.blade.php": {
+    "mtime": 1795372809.7965176,
+    "seen": 1795453736.6132455,
+    "ast_hash": "b9bd08ae2a51cefccfca090659af7672",
+    "semantic_hash": ""
+  },
+  "resources/views/surat/sku.blade.php": {
+    "mtime": 1795385180.86426,
+    "seen": 1795453736.613248,
+    "ast_hash": "0b9cdad468d34000652dd8329518386a",
+    "semantic_hash": ""
+  },
+  "resources/js/features/DragableActionButton/components/buttonCariAntrianSurat.jsx": {
+    "mtime": 1796158370.7790785,
+    "seen": 1796201703.3359413,
+    "ast_hash": "9053bba536dd72efc9cab76961de5898",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_11_25_162636_media.php": {
+    "mtime": 1795624142.2025743,
+    "seen": 1795636039.4806168,
+    "ast_hash": "80f0ce7491988011c95b171467ed9948",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/partials/kelolaGaleri.jsx": {
+    "mtime": 1796201326.614366,
+    "seen": 1796201703.3357303,
+    "ast_hash": "a291dda1f8a268f44fb0b1d6a5d8b678",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/berita/components/skeletonKelolaBerita.jsx": {
+    "mtime": 1795729835.073207,
+    "seen": 1795729936.7039487,
+    "ast_hash": "a80ea356ea5fd55b4962c7621538ff59",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/components/skeletonKelolaGaleri.jsx": {
+    "mtime": 1796085044.5785136,
+    "seen": 1796201703.3361087,
+    "ast_hash": "3519d23a57ba3108f1836fa3c9d53b2a",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/baganDesa.jsx": {
+    "mtime": 1795734027.4305367,
+    "seen": 1795734096.8426206,
+    "ast_hash": "939c82a8aebfed36c7a939114dff8a5d",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/imgHome.jsx": {
+    "mtime": 1795734007.9061463,
+    "seen": 1795734096.8426251,
+    "ast_hash": "0f2b05e028f942f5528c055c17864f3f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/profilKepdes.jsx": {
+    "mtime": 1795734052.474574,
+    "seen": 1795734096.8426359,
+    "ast_hash": "4f0b8abc639857c543ab0dcbc403c493",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/visiMisi.jsx": {
+    "mtime": 1795734615.291936,
+    "seen": 1796201703.3363733,
+    "ast_hash": "367c6c9ad46ab08635f416218e184369",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddImgDasboard.js": {
+    "mtime": 1795734010.7140656,
+    "seen": 1796201703.3363805,
+    "ast_hash": "14096533b408b786c81abc455c27738c",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddProfilKepdes.js": {
+    "mtime": 1795734005.9827116,
+    "seen": 1795734096.8426611,
+    "ast_hash": "5b5e1ce27ab386d3dda6e28cbe98c086",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddVisiMisi.js": {
+    "mtime": 1795734011.7997153,
+    "seen": 1796201703.3363943,
+    "ast_hash": "4a1313bf2b33e4afba9b25228e0ec7b1",
+    "semantic_hash": ""
+  },
+  "app/Models/Artikel.php": {
+    "mtime": 1795638570.2747238,
+    "seen": 1795639798.8930886,
+    "ast_hash": "70234e4eb388e14a9d4e54b105e1f6aa",
+    "semantic_hash": ""
+  },
+  "app/Models/Galeri.php": {
+    "mtime": 1795721041.2038503,
+    "seen": 1795721066.705813,
+    "ast_hash": "71ff9612891cf550ef313a474923dd8f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/berita/components/actionArtikel.jsx": {
+    "mtime": 1795639718.3004818,
+    "seen": 1795639798.8938217,
+    "ast_hash": "97744f07618ac7695daf65abfaefa06d",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/berita/components/formArtikel.jsx": {
+    "mtime": 1795640273.463786,
+    "seen": 1795640283.1150084,
+    "ast_hash": "283274936b50c63d793cff6300de8144",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/berita/hooks/useFormArtikel.js": {
+    "mtime": 1795639713.7259808,
+    "seen": 1796201703.3360946,
+    "ast_hash": "1ff35becc174952cf102eb7c6e2304c3",
+    "semantic_hash": ""
+  },
+  "app/Notifications/notificationSekdes.php": {
+    "mtime": 1795896145.6197934,
+    "seen": 1796085099.5767395,
+    "ast_hash": "ebc6e9d7bd9008b7a474a1138c474a9b",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/jamPelayanan.jsx": {
+    "mtime": 1795645237.7741873,
+    "seen": 1795645271.2999,
+    "ast_hash": "5d2a979cb97973e959b7a5d36f5fb047",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/kontakDesa.jsx": {
+    "mtime": 1795734027.7059445,
+    "seen": 1795734096.8426318,
+    "ast_hash": "35c5024707ed02a1b143006c4e3ed4b6",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddJamPelayanan.js": {
+    "mtime": 1795645215.3252563,
+    "seen": 1795645271.2999115,
+    "ast_hash": "6c7bdc0a3b3563587518c019dcef26ea",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddKontakDesa.js": {
+    "mtime": 1795645215.8567712,
+    "seen": 1795645271.2999132,
+    "ast_hash": "ff5cddd686481cc1a2817ead4e9782b8",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddBaganDesa.js": {
+    "mtime": 1795645520.4803457,
+    "seen": 1795645556.1889238,
+    "ast_hash": "2faaa58c00615fa9cff5a06dadd6c8f0",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/components/addMedia.jsx": {
+    "mtime": 1795725204.552936,
+    "seen": 1796201703.3361018,
+    "ast_hash": "d4282b503db4c05cec6a14dcad7ba893",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/hooks/useAddMedia.js": {
+    "mtime": 1795725203.888379,
+    "seen": 1796201703.336112,
+    "ast_hash": "2b37ff314fc5fb80d83c7338aabacc70",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/utils/helperObjek.js": {
+    "mtime": 1795726514.403872,
+    "seen": 1796201703.3361187,
+    "ast_hash": "af68d46c42e83dede061a14ba5e1f176",
+    "semantic_hash": ""
+  },
+  "resources/js/components/loadingSearchCard.jsx": {
+    "mtime": 1796138530.1608112,
+    "seen": 1796201703.3358939,
+    "ast_hash": "621d7d065ee0d85f233c45d2e2877833",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/components/actionMedia.jsx": {
+    "mtime": 1795725204.9291615,
+    "seen": 1796201703.3360977,
+    "ast_hash": "39ab2e4b5d2e0222c5f99c56f54fd5b6",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/hooks/useCariGaleri.js": {
+    "mtime": 1795726514.0901551,
+    "seen": 1796201703.336115,
+    "ast_hash": "f9384a7411530a67525b1a4e0b83d4cb",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/skeletonProfilBeranda.jsx": {
+    "mtime": 1796206566.041892,
+    "seen": 1796206649.1428075,
+    "ast_hash": "8cb0b52847303f277c6092ed1a5443e7",
+    "semantic_hash": ""
+  },
+  "app/Notifications/notificationKades.php": {
+    "mtime": 1795896136.2246068,
+    "seen": 1796085099.5767367,
+    "ast_hash": "ff857d4ad17ad1e38ce4758d1f7f7ac4",
+    "semantic_hash": ""
+  },
+  "resources/js/features/penyuratan/components/cekStatusPengajuan.jsx": {
+    "mtime": 1796158358.0780144,
+    "seen": 1796201703.3362782,
+    "ast_hash": "3b0415250dd62a0e7b4e638bcd55381a",
+    "semantic_hash": ""
+  },
+  "resources/js/features/DragableActionButton/components/buttonBuatPengaduan.jsx": {
+    "mtime": 1796142717.8492248,
+    "seen": 1796142727.154467,
+    "ast_hash": "61298fcdf88fc7049d0475bfa7de1df5",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/IndeksDesaController.php": {
+    "mtime": 1796234733.7549129,
+    "seen": 1796234959.451615,
+    "ast_hash": "37160fe428e7ebfb6187feb0d1e013ff",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/PengaduanController.php": {
+    "mtime": 1796158332.9201534,
+    "seen": 1796168755.969423,
+    "ast_hash": "7ad175978716ded3b6fdfd03e4884ade",
+    "semantic_hash": ""
+  },
+  "app/Models/IndeksDesa.php": {
+    "mtime": 1796234733.752894,
+    "seen": 1796234959.4516811,
+    "ast_hash": "a199bc865cb0ca798d7f9f3a1a13bc3b",
+    "semantic_hash": ""
+  },
+  "app/Models/IndeksDimensi.php": {
+    "mtime": 1796168231.200761,
+    "seen": 1796168755.9695082,
+    "ast_hash": "a6b3f5a51f5ced6791cc5f668aee7299",
+    "semantic_hash": ""
+  },
+  "app/Models/IndeksStatus.php": {
+    "mtime": 1796168231.7598095,
+    "seen": 1796168755.9695117,
+    "ast_hash": "7b9486c82eca0875e056ac2945199712",
+    "semantic_hash": ""
+  },
+  "app/Models/IndeksSubDimensi.php": {
+    "mtime": 1796168231.435671,
+    "seen": 1796168755.9695158,
+    "ast_hash": "f74b584b7a2e372565c849a56be6efbd",
+    "semantic_hash": ""
+  },
+  "app/Models/Pengaduan.php": {
+    "mtime": 1796150248.9400234,
+    "seen": 1796168755.9695435,
+    "ast_hash": "7677524ecbf8869646f12f95cef2fecf",
+    "semantic_hash": ""
+  },
+  "app/Notifications/notifStatusPengaduan.php": {
+    "mtime": 1796155855.2628698,
+    "seen": 1796168755.9695814,
+    "ast_hash": "e19dfaeb991511da09c230e3136651e0",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_01_180107_pengaduan_penduduk.php": {
+    "mtime": 1796148938.2983153,
+    "seen": 1796168755.9697828,
+    "ast_hash": "da34c4f92a5acd7bfeaea31f7cb72556",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_01_201043_add_email_notifikasi_to_pengaduan.php": {
+    "mtime": 1796155855.1248686,
+    "seen": 1796168755.9697874,
+    "ast_hash": "ca75ca24f0dffddb741c7cd0af80cbab",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_01_225416_indeks_desa.php": {
+    "mtime": 1796172127.879475,
+    "seen": 1796172177.1255417,
+    "ast_hash": "b61179778df54f3690c2e1b125b383cd",
+    "semantic_hash": ""
+  },
+  "database/seeders/IndeksDesaSeeder.php": {
+    "mtime": 1796171076.3080447,
+    "seen": 1796171178.2777057,
+    "ast_hash": "37ba3240246dca210f92b2de56d48ffc",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/indeks_desa.jsx": {
+    "mtime": 1796201342.4843633,
+    "seen": 1796201703.3357246,
+    "ast_hash": "2fe56428e08faed1dc6a8d3a14ec9e40",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/Layanan/managementPengaduan.jsx": {
+    "mtime": 1796152321.8855257,
+    "seen": 1796168755.9699812,
+    "ast_hash": "1dc78954503cb6b685a5c54e0a1960c5",
+    "semantic_hash": ""
+  },
+  "resources/js/components/copyButton.jsx": {
+    "mtime": 1796153403.4194565,
+    "seen": 1796168755.9701877,
+    "ast_hash": "f85e44005b08631e622460d19fc693b4",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/dimensiRadarChart.jsx": {
+    "mtime": 1796168359.056754,
+    "seen": 1796168755.9706054,
+    "ast_hash": "7086288305844207a7ec9a841408fe3f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/formIndeksDesa.jsx": {
+    "mtime": 1796172129.1973214,
+    "seen": 1796172177.126079,
+    "ast_hash": "29562bebba283d88fc6f6cb179c720b8",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/headerIndeks.jsx": {
+    "mtime": 1796233902.8002994,
+    "seen": 1796234127.5766335,
+    "ast_hash": "15c7feb3957e241c9e4055c5211a3c76",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/kartuGrafik.jsx": {
+    "mtime": 1796168358.4637892,
+    "seen": 1796168755.9706147,
+    "ast_hash": "e81fb0f17a1a7aaf54eb3d77b2e5726f",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/kosongIndeks.jsx": {
+    "mtime": 1796233902.8002994,
+    "seen": 1796234127.5766394,
+    "ast_hash": "519e2cdb51d1cbfbbbf6970b7d345380",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/ringkasanIndeks.jsx": {
+    "mtime": 1796172129.4536338,
+    "seen": 1796172177.1260912,
+    "ast_hash": "69d145bf9c975db74d0af4652b130348",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/skeletonIndeksDesa.jsx": {
+    "mtime": 1796168408.8983388,
+    "seen": 1796168755.970625,
+    "ast_hash": "4afb66d6957ea160c0279994ac815e90",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/subDimensiBarChart.jsx": {
+    "mtime": 1796168359.190152,
+    "seen": 1796168755.9706283,
+    "ast_hash": "4b5c4859de0e68d042c2d127b5c006b3",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/tabelSkor.jsx": {
+    "mtime": 1796168408.474702,
+    "seen": 1796168755.9706316,
+    "ast_hash": "b3fbef8d898de365d68e49ac59d0eabb",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/components/trenIndeksChart.jsx": {
+    "mtime": 1796168358.9298449,
+    "seen": 1796168755.9706354,
+    "ast_hash": "e612d6e5273a51213189e1fb47989087",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/hooks/useChartIndeks.js": {
+    "mtime": 1796168314.2074528,
+    "seen": 1796201703.336148,
+    "ast_hash": "9029456cfc3c034096af0454ef7144c3",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/hooks/useFormIndeksDesa.js": {
+    "mtime": 1796172129.8521311,
+    "seen": 1796201703.3361502,
+    "ast_hash": "40a7b5d40b37495709177f2deba931f5",
+    "semantic_hash": ""
+  },
+  "resources/js/features/indeks_desa/utils/indeksDesa.js": {
+    "mtime": 1796171127.2692242,
+    "seen": 1796171178.2781065,
+    "ast_hash": "3a99323be52ba57d261b9dec3af199ca",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/addPengaduan.jsx": {
+    "mtime": 1796153432.213483,
+    "seen": 1796201703.3362296,
+    "ast_hash": "b766195e2b91ca5ee85ad904c10185af",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/alertSuccessPengaduan.jsx": {
+    "mtime": 1796153429.9081173,
+    "seen": 1796168755.9707756,
+    "ast_hash": "5050c3447de40a7baa10b666c9cf95cf",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/cardPengaduan.jsx": {
+    "mtime": 1796155939.0458953,
+    "seen": 1796168755.9707787,
+    "ast_hash": "17cf467ac7c22c919bbdf26d0de07b62",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/detailPengaduan.jsx": {
+    "mtime": 1796155938.6990416,
+    "seen": 1796168755.9707818,
+    "ast_hash": "5a7e37ccb3df3152d7b6acca9d98a8cc",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/hasilCekPengaduan.jsx": {
+    "mtime": 1796158347.700644,
+    "seen": 1796168755.9707854,
+    "ast_hash": "b0f4fb8c55a256524dd83ce7f6988986",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/skeletonManagementPengaduan.jsx": {
+    "mtime": 1796151225.863909,
+    "seen": 1796168755.9707897,
+    "ast_hash": "208f546ba8d49004deecb353cca28b7e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/statusEmailPengaduan.jsx": {
+    "mtime": 1796155938.0516057,
+    "seen": 1796168755.9707932,
+    "ast_hash": "36cea289e39b39977c54fcfaada3c446",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/components/tanggapiPengaduan.jsx": {
+    "mtime": 1796152313.448164,
+    "seen": 1796168755.9707963,
+    "ast_hash": "b11ed01a848aa3d41741baedf9565d90",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/hooks/useAddPengaduan.js": {
+    "mtime": 1796153431.7175968,
+    "seen": 1796201703.336255,
+    "ast_hash": "bdb21fa950e3ddd80726ac031571b7a7",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/hooks/useKirimEmailPengaduan.js": {
+    "mtime": 1796155937.5830314,
+    "seen": 1796168755.9708033,
+    "ast_hash": "0f6ed966af624ef3ba37172355b32f69",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/hooks/useTanggapiPengaduan.js": {
+    "mtime": 1796152312.518023,
+    "seen": 1796168755.9708068,
+    "ast_hash": "938b26a6d4bb80b737070ba783f6f5bd",
+    "semantic_hash": ""
+  },
+  "resources/js/features/pengaduan/utils/objek_helper_pengaduan.js": {
+    "mtime": 1796155938.519248,
+    "seen": 1796201703.336264,
+    "ast_hash": "f2adf12a37c7b45b2c26956a21048f68",
+    "semantic_hash": ""
+  },
+  "resources/views/emails/uiEmailPengaduan.blade.php": {
+    "mtime": 1796155895.1739347,
+    "seen": 1796168755.9711173,
+    "ast_hash": "f96e539c11f827fc67ad4f5f33969056",
+    "semantic_hash": ""
+  },
+  "tests/Feature/IndeksDesaTest.php": {
+    "mtime": 1796234929.458037,
+    "seen": 1796234959.4527555,
+    "ast_hash": "b3167b8cf1a1e5f99399d86659dd9f79",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/galeriDesa.jsx": {
+    "mtime": 1796211143.668474,
+    "seen": 1796211381.0551763,
+    "ast_hash": "85855921bdd8c764ecb9cc50301ea04e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/galeri/components/mediaPreview.jsx": {
+    "mtime": 1796201325.8996024,
+    "seen": 1796201703.336105,
+    "ast_hash": "a0e9a32e000cdbcb619aac74ce90a2fb",
+    "semantic_hash": ""
+  },
+  "database/seeders/ArtikelSeeder.php": {
+    "mtime": 1796202522.6835916,
+    "seen": 1796202537.8138113,
+    "ast_hash": "c762058305016305cfcee3bdc585ff98",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/kerja-bakti-bersihkan-saluran-irigasi-persawahan.jpg": {
+    "mtime": 1796202507.240558,
+    "seen": 1796202537.81445,
+    "ast_hash": "c0bfd61e111674f22b7768d0a188c6be",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/musyawarah-desa-bahas-rencana-kerja-pemerintah-desa-2027.jpg": {
+    "mtime": 1796202507.1239429,
+    "seen": 1796202537.8144522,
+    "ast_hash": "89ff48425d521e64b9c5e80e9cc7bdf1",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/pembangunan-jalan-desa-tahap-2-resmi-dimulai.jpg": {
+    "mtime": 1796202506.7452486,
+    "seen": 1796202537.8144538,
+    "ast_hash": "d4f81ea2cc3f4726a9c38529c5dc35eb",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/penyaluran-blt-dana-desa-tahap-iii-berjalan-lancar.jpg": {
+    "mtime": 1796202506.9967673,
+    "seen": 1796202537.8144555,
+    "ast_hash": "e2c756b20256cc14f8f6c3847f8f52fa",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/posyandu-balita-rutin-digelar-setiap-bulan.jpg": {
+    "mtime": 1796202506.8716948,
+    "seen": 1796202537.8144574,
+    "ast_hash": "a113a274f41c1dd29452f5830eebd164",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/artikel/rencana-festival-budaya-mandar-di-desa-bonne-bonne.jpg": {
+    "mtime": 1796202507.3651488,
+    "seen": 1796202537.8144593,
+    "ast_hash": "6cf83bd9eec602308c471b4b6ca089c2",
+    "semantic_hash": ""
+  },
+  "database/seeders/KependudukanSeeder.php": {
+    "mtime": 1796238760.7882543,
+    "seen": 1796239007.5030015,
+    "ast_hash": "5dfd8b9454053056647d05a928b5bfbb",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_02_091809_add_dusun_to_penduduks_table.php": {
+    "mtime": 1796203097.4187677,
+    "seen": 1796203142.969628,
+    "ast_hash": "8c90f47a545d8315ed4c168e5ef3cb62",
+    "semantic_hash": ""
+  },
+  "database/seeders/ApbsDesaSeeder.php": {
+    "mtime": 1796213293.75543,
+    "seen": 1796213505.9041867,
+    "ast_hash": "eaee38ab398e2e1a60e7ac3de01a2724",
+    "semantic_hash": ""
+  },
+  "app/Models/PotensiDesa.php": {
+    "mtime": 1796204831.8049526,
+    "seen": 1796205067.624287,
+    "ast_hash": "c367725fba6134cd29ee0f6e78250066",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_02_093506_create_potensi_desas_table.php": {
+    "mtime": 1796204831.5436401,
+    "seen": 1796205067.6243987,
+    "ast_hash": "8b97b4391be6df17d9aa659ccbf55435",
+    "semantic_hash": ""
+  },
+  "database/seeders/PotensiDesaSeeder.php": {
+    "mtime": 1796204983.2737894,
+    "seen": 1796205067.6244166,
+    "ast_hash": "4499a94b8aa4fc6c7e10640387f090c2",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/partials/kelolaPotensi.jsx": {
+    "mtime": 1796204919.3222528,
+    "seen": 1796205067.624496,
+    "ast_hash": "380b2b9da098bd59aeed60c692c33350",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/potensi/components/actionPotensi.jsx": {
+    "mtime": 1796204877.8393512,
+    "seen": 1796205067.624803,
+    "ast_hash": "8af965de8d43aa77ebd8c6f23bfa417e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/potensi/components/formPotensi.jsx": {
+    "mtime": 1796204901.6132517,
+    "seen": 1796205067.624805,
+    "ast_hash": "5dc57729fa3cba96b357c64e50e53d21",
+    "semantic_hash": ""
+  },
+  "resources/js/features/cms/potensi/hooks/useFormPotensi.js": {
+    "mtime": 1796204877.7864265,
+    "seen": 1796205067.6248066,
+    "ast_hash": "324234b46538f7638493619bdd533d42",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Potensi/detailPotensi.jsx": {
+    "mtime": 1796211068.985746,
+    "seen": 1796211085.4017665,
+    "ast_hash": "93fe632cc769c1baaf2fae35ae014bcb",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-perikanan.jpg": {
+    "mtime": 1796204982.862087,
+    "seen": 1796205067.6252136,
+    "ast_hash": "d8e88abad556876aae3031e5b0f924a2",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-perkebunan.jpg": {
+    "mtime": 1796204982.4441507,
+    "seen": 1796205067.6252162,
+    "ast_hash": "a833b34beea25b4ee46b2a33e65f9c43",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-pertanian.jpg": {
+    "mtime": 1796204982.27368,
+    "seen": 1796205067.6252215,
+    "ast_hash": "353590f662b112d68585da5ea3b5140d",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-peternakan.jpg": {
+    "mtime": 1796204982.6045043,
+    "seen": 1796205067.6252258,
+    "ast_hash": "f98ef3d490c74b691d60ae32b431ef9f",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-umkm.jpg": {
+    "mtime": 1796204983.0080786,
+    "seen": 1796205067.625228,
+    "ast_hash": "a65c5dd2880c08d42364ee019222bd3f",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/potensi/potensi-wisata.jpg": {
+    "mtime": 1796204983.1168654,
+    "seen": 1796205067.6252306,
+    "ast_hash": "c9d5c2402534ca108ef2a031962f1ac8",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Potensi/daftarPotensi.jsx": {
+    "mtime": 1796211059.0362635,
+    "seen": 1796211085.401764,
+    "ast_hash": "0af6a094801fef1b46554750ceaa42a0",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Home/partials/skeletonHome.jsx": {
+    "mtime": 1796205512.660566,
+    "seen": 1796205552.4392383,
+    "ast_hash": "a931bfc45de4ca7fd5ded7ace2e6f848",
+    "semantic_hash": ""
+  },
+  "database/seeders/ProfilDesaSeeder.php": {
+    "mtime": 1796206500.116932,
+    "seen": 1796206649.142004,
+    "ast_hash": "4e692c0c69ac93a73b5fc110b6e148aa",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Profil/profil.jsx": {
+    "mtime": 1796211059.034245,
+    "seen": 1796211085.4017785,
+    "ast_hash": "1cbdf30a0e27e54cec48997466cafa88",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/components/wilayahDesa.jsx": {
+    "mtime": 1796206560.274304,
+    "seen": 1796206649.1428146,
+    "ast_hash": "6f281857ef30093cfbb1494104c6913c",
+    "semantic_hash": ""
+  },
+  "resources/js/features/profilDesa/hooks/useAddWilayahDesa.js": {
+    "mtime": 1796206554.8807795,
+    "seen": 1796206649.1428378,
+    "ast_hash": "6813842642d594a8b2d04a878cbcfa8a",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/profil/bagan-bpd.jpg": {
+    "mtime": 1796206509.3996491,
+    "seen": 1796206649.142997,
+    "ast_hash": "43725833e21ed0139c625ca96474ed3b",
+    "semantic_hash": ""
+  },
+  "database/seeders/images/profil/bagan-pemerintahan-desa.jpg": {
+    "mtime": 1796206509.3441927,
+    "seen": 1796206649.1430001,
+    "ast_hash": "4433a1b02fc3afb093817639a7902a8b",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Profil/partials/skeletonProfil.jsx": {
+    "mtime": 1796206732.0556378,
+    "seen": 1796206748.5139222,
+    "ast_hash": "076bd9e66c1e21f49e3a7a09f0628f82",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Potensi/partials/skeletonPotensi.jsx": {
+    "mtime": 1796207203.4508026,
+    "seen": 1796207281.4887044,
+    "ast_hash": "78c83259895900c44bc06c7e63592423",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Berita/daftarBerita.jsx": {
+    "mtime": 1796211059.0382583,
+    "seen": 1796211085.4017262,
+    "ast_hash": "8b2d38ac5badb68eabbf3e6b36e4862c",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Berita/detailBerita.jsx": {
+    "mtime": 1796211068.966557,
+    "seen": 1796211085.4017286,
+    "ast_hash": "f1175fc20747a03108844915865ed6c1",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Berita/partials/skeletonBerita.jsx": {
+    "mtime": 1796207456.8648264,
+    "seen": 1796207510.4284704,
+    "ast_hash": "64d57f998443e52c3f7640d0c38ae848",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Ppid/partials/skeletonPpid.jsx": {
+    "mtime": 1796208430.6349118,
+    "seen": 1796208474.2457068,
+    "ast_hash": "87684f392bcf453018d8e0edb2dee768",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Ppid/ppid.jsx": {
+    "mtime": 1796211059.041256,
+    "seen": 1796211085.4017735,
+    "ast_hash": "49d14b68bbcfc5e2a02ab4f020b30026",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Galeri/galeri.jsx": {
+    "mtime": 1796211345.9947934,
+    "seen": 1796211381.055156,
+    "ast_hash": "a307ece67559aecf6da06909480446f5",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/Galeri/partials/skeletonGaleri.jsx": {
+    "mtime": 1796211351.8408122,
+    "seen": 1796211381.055159,
+    "ast_hash": "e6e4e5aac34c1c496ddd866ebfb82e04",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/dusun.jsx": {
+    "mtime": 1796213407.216293,
+    "seen": 1796213505.9043763,
+    "ast_hash": "a69c91c09655048bf813e504ee498a87",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/skeletonPenduduk.jsx": {
+    "mtime": 1796213407.346942,
+    "seen": 1796213505.904385,
+    "ast_hash": "766650748de05fc37f6a8da7570de0f2",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Penduduk/partials/wajibPilih.jsx": {
+    "mtime": 1796213407.3570354,
+    "seen": 1796213505.9043868,
+    "ast_hash": "e48fe0acf8a64832405c36acf0bb2b67",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/skeletonApbs.jsx": {
+    "mtime": 1796232993.2286673,
+    "seen": 1796233013.5666678,
+    "ast_hash": "daebb29e79fc8d7240c9ed18d21d58d5",
+    "semantic_hash": ""
+  },
+  "resources/js/features/infografis/kartu.jsx": {
+    "mtime": 1796215432.018149,
+    "seen": 1796215457.9857104,
+    "ast_hash": "050e8f55a34dea0ac3e8042e2752bdaf",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/belanjaDesa.jsx": {
+    "mtime": 1796232795.888439,
+    "seen": 1796232831.0955193,
+    "ast_hash": "6602250239560c8cc3cf14e9469c791d",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/danaDesa.jsx": {
+    "mtime": 1796234014.0841858,
+    "seen": 1796234127.5762665,
+    "ast_hash": "d28f2110d0930e67755a631d32961c42",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/keuanganDesa.jsx": {
+    "mtime": 1796232795.888439,
+    "seen": 1796232831.0955236,
+    "ast_hash": "a7f3a3b161bd9fd8c49b0c754ba5ce0a",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/pendapatanDesaTahunIni.jsx": {
+    "mtime": 1796232795.888439,
+    "seen": 1796232831.0955298,
+    "ast_hash": "b2829bd4286301e2890f419fb286e84a",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/pendapatanTahunKeTahun.jsx": {
+    "mtime": 1796215536.8812957,
+    "seen": 1796215556.2576873,
+    "ast_hash": "0bc1819391b45d0a63be4eec5487d0e8",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Apbs/partials/umum.jsx": {
+    "mtime": 1796232795.8868291,
+    "seen": 1796232831.095537,
+    "ast_hash": "9b3f26bda7402c057983b519604b049c",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/SdgsDesaController.php": {
+    "mtime": 1796237315.8983903,
+    "seen": 1796239007.5027893,
+    "ast_hash": "ccdab7d6e1be95af81e8f629ff32697f",
+    "semantic_hash": ""
+  },
+  "app/Models/SdgsDesa.php": {
+    "mtime": 1796233725.1670723,
+    "seen": 1796234127.575896,
+    "ast_hash": "47cb949338e81cb27b5fff7e8369b704",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_03_000000_sdgs_desa.php": {
+    "mtime": 1796233724.8548415,
+    "seen": 1796234127.5760393,
+    "ast_hash": "d9c2d4f905c1920139512aa94b2f2758",
+    "semantic_hash": ""
+  },
+  "database/seeders/SdgsDesaSeeder.php": {
+    "mtime": 1796233725.600219,
+    "seen": 1796234127.5760725,
+    "ast_hash": "734013b5c7df5b8fe533955e018a4b3f",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/admin/CMS/sdgs_desa.jsx": {
+    "mtime": 1796233985.1545572,
+    "seen": 1796234127.5762136,
+    "ast_hash": "6e5588747c7cf359303100d0a6f25437",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Sdgs/partials/heroSdgs.jsx": {
+    "mtime": 1796234094.0186362,
+    "seen": 1796234127.576323,
+    "ast_hash": "40496a05162c9aaf1030939cb9583beb",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Sdgs/partials/kartuTujuan.jsx": {
+    "mtime": 1796234073.4202528,
+    "seen": 1796234127.5763273,
+    "ast_hash": "6f1116c7b28ad4a70d90cb170180de34",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Sdgs/partials/skeletonSdgs.jsx": {
+    "mtime": 1796234073.630593,
+    "seen": 1796234127.57633,
+    "ast_hash": "2ec9ae1c8778da31befab3e5584a72fa",
+    "semantic_hash": ""
+  },
+  "resources/js/features/infografis/pilihTahun.jsx": {
+    "mtime": 1796234019.2029529,
+    "seen": 1796234127.5766702,
+    "ast_hash": "6762ff590baa552e7ed99812e73ce8bd",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/components/daftarTujuan.jsx": {
+    "mtime": 1796233984.7270553,
+    "seen": 1796234127.5769572,
+    "ast_hash": "ec1c5cad7482cb9dd07a2a0445c37fe6",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/components/formSdgsDesa.jsx": {
+    "mtime": 1796233984.2860441,
+    "seen": 1796234127.5769644,
+    "ast_hash": "33b16234255bc167147fd5ce1e12e1ca",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/components/ringkasanSdgs.jsx": {
+    "mtime": 1796233984.4845603,
+    "seen": 1796234127.5769675,
+    "ast_hash": "333907fed0851184bf6dc8f507e2a00b",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/components/skeletonSdgsDesa.jsx": {
+    "mtime": 1796233984.945778,
+    "seen": 1796234127.5769703,
+    "ast_hash": "26a7a46f0fe56a1b76eee5dd2fe4b207",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/hooks/useFormSdgsDesa.js": {
+    "mtime": 1796233984.0980196,
+    "seen": 1796234127.5769725,
+    "ast_hash": "44e231627e257807272b67368176048e",
+    "semantic_hash": ""
+  },
+  "resources/js/features/sdgs_desa/utils/sdgsDesa.js": {
+    "mtime": 1796233983.8914921,
+    "seen": 1796234127.5769753,
+    "ast_hash": "9bf52c99eb3d162335ffed2a4c2ff189",
+    "semantic_hash": ""
+  },
+  "tests/Feature/SdgsDesaTest.php": {
+    "mtime": 1796233839.954517,
+    "seen": 1796234127.5770917,
+    "ast_hash": "66f604466d3248c62a29d52584090bc4",
+    "semantic_hash": ""
+  },
+  "database/seeders/IndeksDesaDummySeeder.php": {
+    "mtime": 1796234746.2548618,
+    "seen": 1796234959.4518383,
+    "ast_hash": "eba2d15d72002fc715bd27146a6db14c",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/indeksDesa.jsx": {
+    "mtime": 1796234911.741213,
+    "seen": 1796234959.4520013,
+    "ast_hash": "783c7fd6e130e66f00e0412ad0ebe630",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/grafikIndeks.jsx": {
+    "mtime": 1796234910.7480216,
+    "seen": 1796234959.452003,
+    "ast_hash": "624e5f4d1aaaf07e8ce294d1899e5ee9",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/heroIndeks.jsx": {
+    "mtime": 1796234909.7713168,
+    "seen": 1796234959.4520051,
+    "ast_hash": "96adddc1e5fb495bbcff8049f5d8e21b",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/kartuDimensi.jsx": {
+    "mtime": 1796234910.286505,
+    "seen": 1796234959.4520066,
+    "ast_hash": "54d7a9ff003508b1b49acdc4e204d65e",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/rincianDimensi.jsx": {
+    "mtime": 1796234911.1783905,
+    "seen": 1796234959.4520082,
+    "ast_hash": "421cd1dc53ecec4f0682b1f8fa8673c4",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/skeletonIndeks.jsx": {
+    "mtime": 1796235671.6222768,
+    "seen": 1796235683.7227242,
+    "ast_hash": "8302882b327bf0ba9724e374051df047",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/tanggaStatus.jsx": {
+    "mtime": 1796234909.9888422,
+    "seen": 1796234959.4520123,
+    "ast_hash": "800794ae9fdc671069d645904e764a29",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/IndeksDesa/partials/umum.jsx": {
+    "mtime": 1796234909.5479176,
+    "seen": 1796234959.452014,
+    "ast_hash": "278acdafacdb0894ae67f3b6b0a3e016",
+    "semantic_hash": ""
+  },
+  "public/svg/IndeksDesa.svg": {
+    "mtime": 1789223740.2557845,
+    "seen": 1796234959.4529107,
+    "ast_hash": "6eafd0e26df86f75247a3e0e4971a8af",
+    "semantic_hash": ""
+  },
+  "database/seeders/BansosSeeder.php": {
+    "mtime": 1796238805.0071204,
+    "seen": 1796239007.5029893,
+    "ast_hash": "cfeb9804f61ffecd73cca565152504fc",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/partials/cekPenerimaBansos.jsx": {
+    "mtime": 1796238891.5393145,
+    "seen": 1796239007.5031502,
+    "ast_hash": "96558eee4e4ffaf8ebc2df09d3c329e3",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/partials/grafikBansos.jsx": {
+    "mtime": 1796238892.0494378,
+    "seen": 1796239007.5031526,
+    "ast_hash": "9b09d10312f9e59140a5b3a7e714160c",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/partials/kartuProgram.jsx": {
+    "mtime": 1796238891.8193886,
+    "seen": 1796239007.5031545,
+    "ast_hash": "d17038926b3a430d55eb77b906405654",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/partials/skeletonBansos.jsx": {
+    "mtime": 1796239588.1905904,
+    "seen": 1796239601.2536945,
+    "ast_hash": "817c176ff8d5afd4c66088922f212a27",
+    "semantic_hash": ""
+  },
+  "resources/js/Pages/infografis/Bansos/partials/umum.jsx": {
+    "mtime": 1796238891.255718,
+    "seen": 1796239007.503158,
+    "ast_hash": "13e8cad0a15122fa108858ba6ed680fd",
+    "semantic_hash": ""
+  },
+  "tests/Feature/BansosTest.php": {
+    "mtime": 1796241177.5746052,
+    "seen": 1796241198.940974,
+    "ast_hash": "75be5ebf6784e1d51f198e3d2b491ba3",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_03_100000_perbaiki_dusun_lampa_pada_penduduks.php": {
+    "mtime": 1796239273.6682706,
+    "seen": 1796239496.3556826,
+    "ast_hash": "cdf5a5cd1e62043e9b68f192487e04e4",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1795367985.752493,
+    "seen": 1795368052.168581,
+    "ast_hash": "067a2c2b2dd5c299070e6bf634de34de",
+    "semantic_hash": ""
+  }
+}
